@@ -1,0 +1,16 @@
+# individual-level files, scores and downloads: never commit
+data/
+data_solved/
+*.pkl
+*.npz
+*.npy
+
+# written by `make paper`
+output/
+
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.DS_Store

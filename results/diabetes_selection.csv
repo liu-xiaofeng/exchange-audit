@@ -1,0 +1,6 @@
+rule,participants,development,kept,kept_development,same,changed,changed_development,levels
+drug kept if used in at least 1%,69973,41984,8,8,True,0,0,
+10 most frequent specialties,69973,41984,10,10,True,0,0,
+admission_type_id: levels of at least 100 people,69973,41984,3,3,True,0,0,
+admission_source_id: levels of at least 100 people,69973,41984,7,6,False,136,68,HMO Referral
+discharge_disposition_id: levels of at least 100 people,69973,41984,9,9,True,0,0,

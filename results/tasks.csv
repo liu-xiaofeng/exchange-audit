@@ -1,0 +1,11 @@
+task,decision,source,outcome,split,strata,groups,dev_n,dev_cases,test_n,test_cases,predictors,sets
+nacc_dem,Follow-up in a memory clinic,NACC,Dementia at 5 years,Centers,Diagnosis and CDR-SB,21,7362,1061,2993,348,4/8,base/full
+nacc_faq,Follow-up in a memory clinic,NACC,Functional impairment at 5 years,Centers,Diagnosis and CDR-SB,15,4502,489,1975,186,4/8,base/full
+a4_amyloid,Amyloid PET in trial screening,A4 and LEARN,Elevated amyloid,Random,Single list,1,2690,792,1793,528,4/12,base/full
+ideas_amyloid,Amyloid PET in clinical practice,IDEAS,Positive amyloid PET,Practices,MCI or dementia,2,10920,6520,7336,4617,6/103,base/full
+habshd_amyloid,Amyloid PET in a community cohort,HABS-HD,Positive amyloid PET,Random,Single list,1,2611,397,1740,264,5/21/37,base/full/plasma
+nhanes_mort,Preventive review of adults,NHANES,Death within 5 years,Calendar period,"Age band, sex, diabetes",47,9132,1056,17921,1691,16/33,base/full
+support_mort,Supportive care of inpatients,SUPPORT2,Death by day 180,Random,Diagnosis and age decade,66,5380,2476,3587,1651,5/26,base/full
+gusto_mort,Monitoring after myocardial infarction,GUSTO-I,Death by day 30,Regions,Single list,1,24140,1627,16690,1224,3/18,base/full
+diab_readmit,Transitional care of inpatients with diabetes,Diabetes 130-US,Readmission within 30 days,Random,Single list,1,41984,3766,27989,2511,6/29,base/full
+meps_admit,Care management of adults,MEPS,Hospital discharge in the next year,Calendar period,Single list,1,105472,8439,21060,1929,9/17,base/full

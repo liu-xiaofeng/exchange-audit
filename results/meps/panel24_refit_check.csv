@@ -1,0 +1,13 @@
+target,model,places_that_differ_from_the_stored_list,largest_score_difference
+any,logistic,0.0,0.0
+any,logistic_rcs,0.0,2.3806244087154482e-07
+any,boost,0.0,2.3815078975530923e-07
+any,resnet,0.0,7.947285967091489e-07
+any,transformer,0.0,6.357828779002261e-07
+any,tabicl,6.783340116673457e-05,0.013020569782042024
+other,logistic,0.0,0.0024175643920898438
+other,logistic_rcs,0.0,2.3830740669694706e-07
+other,boost,0.0,2.3829137951736357e-07
+other,resnet,0.0,9.5367431640625e-07
+other,transformer,0.0,6.357828779002261e-07
+other,tabicl,0.0,0.0423183694859528

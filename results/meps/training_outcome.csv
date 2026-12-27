@@ -1,0 +1,89 @@
+sample,models,alpha,contrast,model,estimate,lo,hi
+panels 22 and 23,as analyzed,0.05,training on the target,logistic,1.9664545980335457,0.7708300645706332,2.8083989501312314
+panels 22 and 23,as analyzed,0.05,training on the target,logistic_rcs,1.6772700983227307,0.706047635192404,2.4507436487496967
+panels 22 and 23,as analyzed,0.05,"change of method, any stay, from logistic",mean of 4,0.9109311740890698,-0.1592367421523987,1.9526219792570914
+panels 22 and 23,as analyzed,0.05,"change of method, target, from logistic",mean of 4,-0.08675534991324507,-0.7804932866548754,1.081660291193132
+panels 22 and 23,as analyzed,0.05,"training on the target minus change of method, from logistic",mean of 4,1.055523423944476,-0.22985325583519747,1.9162747262240547
+panels 22 and 23,as analyzed,0.05,"change of method, any stay, from logistic_rcs",mean of 4,1.1422787738577225,0.008125556048175869,2.1788559920052917
+panels 22 and 23,as analyzed,0.05,"change of method, target, from logistic_rcs",mean of 4,0.4337767495662226,-0.27274526359449736,1.3565523473262275
+panels 22 and 23,as analyzed,0.05,"training on the target minus change of method, from logistic_rcs",mean of 4,0.5349913244650083,-0.4528440621000358,1.3569371822531995
+panels 22 and 23,as analyzed,0.1,training on the target,logistic,2.6026604973973413,1.495931899277483,3.995541502034694
+panels 22 and 23,as analyzed,0.1,training on the target,logistic_rcs,2.197802197802201,1.1172938179860739,3.299116597869925
+panels 22 and 23,as analyzed,0.1,"change of method, any stay, from logistic",mean of 4,1.059654631083204,-0.1683978467022754,2.5373415540643296
+panels 22 and 23,as analyzed,0.1,"change of method, target, from logistic",mean of 4,0.7374204742625817,-0.19224298686557825,1.606135550980605
+panels 22 and 23,as analyzed,0.1,"training on the target minus change of method, from logistic",mean of 4,1.5430058663141373,0.5294685548032202,2.7174770969490445
+panels 22 and 23,as analyzed,0.1,"change of method, any stay, from logistic_rcs",mean of 4,0.7126332314302236,-0.47381016619900346,1.991829106165858
+panels 22 and 23,as analyzed,0.1,"change of method, target, from logistic_rcs",mean of 4,0.7952573742047414,-0.24631611447487645,1.842171782963502
+panels 22 and 23,as analyzed,0.1,"training on the target minus change of method, from logistic_rcs",mean of 4,1.4851689663719774,0.32209407722161987,2.6842706730585095
+panels 22 and 23,as analyzed,0.2,training on the target,logistic,3.875072296124926,2.4063258167895163,5.247344283689307
+panels 22 and 23,as analyzed,0.2,training on the target,logistic_rcs,3.585887796414111,2.4273736546548608,4.942624823235075
+panels 22 and 23,as analyzed,0.2,training on the target,boost,3.0653556969346463,1.7649214187662337,4.305519814719505
+panels 22 and 23,as analyzed,0.2,training on the target,resnet,3.296703296703296,2.2248230131276374,4.795205900955601
+panels 22 and 23,as analyzed,0.2,training on the target,transformer,3.007518796992481,1.891058152688902,4.26043530113297
+panels 22 and 23,as analyzed,0.2,training on the target,tabicl,3.373819163292846,1.9509991737758132,4.579939774692005
+panels 22 and 23,as analyzed,0.2,"change of method, any stay, from logistic",mean of 4,0.6603046076730318,-0.8916558639124057,1.9940637132556889
+panels 22 and 23,as analyzed,0.2,"change of method, target, from logistic",mean of 4,-0.028918449971077065,-0.8574031231926014,0.6627668346789379
+panels 22 and 23,as analyzed,0.2,"training on the target minus change of method, from logistic",mean of 4,3.2147676884518943,2.0361059595009525,4.543425938260566
+panels 22 and 23,as analyzed,0.2,"change of method, any stay, from logistic_rcs",mean of 4,1.3543474069789814,0.025613883425927863,2.589377483157714
+panels 22 and 23,as analyzed,0.2,"change of method, target, from logistic_rcs",mean of 4,0.9543088490456875,-0.1244124569204267,1.833977674299788
+panels 22 and 23,as analyzed,0.2,"training on the target minus change of method, from logistic_rcs",mean of 4,2.23154038943513,1.1052300949699132,3.5594915104958784
+panels 22 and 23,as analyzed,0.3,training on the target,logistic,3.4702139965297807,1.8331881781838928,5.195656670697635
+panels 22 and 23,as analyzed,0.3,training on the target,logistic_rcs,5.436668594563332,3.5929669843242675,6.833581306422859
+panels 22 and 23,as analyzed,0.3,"change of method, any stay, from logistic",mean of 4,-0.5473849458811908,-2.0348535978541036,0.8440278063481816
+panels 22 and 23,as analyzed,0.3,"change of method, target, from logistic",mean of 4,-0.3470213996529775,-1.3065538818421885,0.5662311470616163
+panels 22 and 23,as analyzed,0.3,"training on the target minus change of method, from logistic",mean of 4,4.017598942410972,2.6436600372983756,5.46687937333083
+panels 22 and 23,as analyzed,0.3,"change of method, any stay, from logistic_rcs",mean of 4,1.5347434520366798,0.23522706852145028,2.643115279033465
+panels 22 and 23,as analyzed,0.3,"change of method, target, from logistic_rcs",mean of 4,-0.23134759976865815,-1.0543371714542529,0.9286236805579356
+panels 22 and 23,as analyzed,0.3,"training on the target minus change of method, from logistic_rcs",mean of 4,3.901925142526652,2.4192080665405706,5.233544053432572
+panel 24,as analyzed,0.05,training on the target,logistic,0.615808823529404,-1.0257285974499109,2.8183819802314782
+panel 24,as analyzed,0.05,training on the target,logistic_rcs,2.573529411764705,0.9408875819527464,3.916728965052668
+panel 24,as analyzed,0.05,"change of method, any stay, from logistic",mean of 4,0.9834558823529336,-1.11195519203058,2.9584750488355636
+panel 24,as analyzed,0.05,"change of method, target, from logistic",mean of 4,0.735294117647059,-0.8737242921480162,2.055924050603577
+panel 24,as analyzed,0.05,"training on the target minus change of method, from logistic",mean of 4,-0.3676470588235295,-1.5415050038554026,1.5293875484134274
+panel 24,as analyzed,0.05,"change of method, any stay, from logistic_rcs",mean of 4,2.38970588235294,0.450181362301529,4.047375124417201
+panel 24,as analyzed,0.05,"change of method, target, from logistic_rcs",mean of 4,0.18382352941176405,-1.2097458587147347,2.071536299753741
+panel 24,as analyzed,0.05,"training on the target minus change of method, from logistic_rcs",mean of 4,0.18382352941176544,-1.5152640435432947,1.7607184816075225
+panel 24,as analyzed,0.1,training on the target,logistic,2.205882352941174,-0.3553354528669547,4.348023356742683
+panel 24,as analyzed,0.1,training on the target,logistic_rcs,3.308823529411764,1.3458969465648862,5.44090056285178
+panel 24,as analyzed,0.1,"change of method, any stay, from logistic",mean of 4,0.5583639705882368,-2.1192138226753974,2.978417044533601
+panel 24,as analyzed,0.1,"change of method, target, from logistic",mean of 4,0.013786764705889243,-2.036745743877897,1.9181596919500148
+panel 24,as analyzed,0.1,"training on the target minus change of method, from logistic",mean of 4,1.6475183823529373,-0.17985781829082087,3.3243578713876976
+panel 24,as analyzed,0.1,"change of method, any stay, from logistic_rcs",mean of 4,2.764246323529411,0.7401357514911139,5.290931132690964
+panel 24,as analyzed,0.1,"change of method, target, from logistic_rcs",mean of 4,1.1167279411764737,-0.7315237982685712,3.0701231690165893
+panel 24,as analyzed,0.1,"training on the target minus change of method, from logistic_rcs",mean of 4,0.544577205882353,-1.3502387662660396,2.2477306926848213
+panel 24,as analyzed,0.2,training on the target,logistic,4.227941176470596,1.5233790691417737,7.414249730886871
+panel 24,as analyzed,0.2,training on the target,logistic_rcs,5.330882352941174,2.659222672520546,8.174004678672327
+panel 24,as analyzed,0.2,training on the target,boost,4.227941176470596,1.4923986017866102,6.346162092624357
+panel 24,as analyzed,0.2,training on the target,resnet,3.308823529411764,0.3958473517254643,5.467529935950992
+panel 24,as analyzed,0.2,training on the target,transformer,4.301470588235268,1.9399498844921432,6.502782163176554
+panel 24,as analyzed,0.2,training on the target,tabicl,4.430147058823519,1.6014155678332052,6.537767575753441
+panel 24,as analyzed,0.2,"change of method, any stay, from logistic",mean of 4,1.0294117647058953,-1.2794578678970407,4.158761918838685
+panel 24,as analyzed,0.2,"change of method, target, from logistic",mean of 4,0.8685661764705865,-1.0812325513150025,2.4607679449884965
+panel 24,as analyzed,0.2,"training on the target minus change of method, from logistic",mean of 4,3.1985294117647003,1.015510110294137,5.099721645497475
+panel 24,as analyzed,0.2,"change of method, any stay, from logistic_rcs",mean of 4,3.9705882352941257,0.9443866329794974,6.872103519195587
+panel 24,as analyzed,0.2,"change of method, target, from logistic_rcs",mean of 4,2.706801470588238,0.22311838926612595,4.2668547683275
+panel 24,as analyzed,0.2,"training on the target minus change of method, from logistic_rcs",mean of 4,1.3602941176470484,-0.8689902249733219,3.8981985028860153
+panel 24,as analyzed,0.3,training on the target,logistic,5.514705882352944,3.2079302609705795,9.01811300143473
+panel 24,as analyzed,0.3,training on the target,logistic_rcs,6.047794117647076,3.333187390542906,8.321147389625628
+panel 24,as analyzed,0.3,"change of method, any stay, from logistic",mean of 4,2.7113970588235334,0.3203545780969468,5.989243534904435
+panel 24,as analyzed,0.3,"change of method, target, from logistic",mean of 4,-0.09650735294117196,-1.6393646318808452,1.0512576648343999
+panel 24,as analyzed,0.3,"training on the target minus change of method, from logistic",mean of 4,2.8033088235294104,0.7346523430891536,4.961192019664283
+panel 24,as analyzed,0.3,"change of method, any stay, from logistic_rcs",mean of 4,3.630514705882354,1.2109181071761579,5.811291528682829
+panel 24,as analyzed,0.3,"change of method, target, from logistic_rcs",mean of 4,0.2895220588235159,-1.3839510152781442,2.1312081531594242
+panel 24,as analyzed,0.3,"training on the target minus change of method, from logistic_rcs",mean of 4,2.4172794117647225,0.17936914619247626,4.182221808448355
+panels 22 and 23,without total expenditure,0.2,training on the target,logistic,3.0653556969346463,1.4684758697018594,4.504083869981644
+panels 22 and 23,without total expenditure,0.2,training on the target,logistic_rcs,4.279930595720072,2.7073296327328595,5.510585722848151
+panels 22 and 23,without total expenditure,0.2,"change of method, any stay, from logistic",mean of 4,0.15905147484094884,-1.4006080930874436,1.6872688042620483
+panels 22 and 23,without total expenditure,0.2,"change of method, target, from logistic",mean of 4,0.2891844997108123,-0.6098284006555464,1.397699008395741
+panels 22 and 23,without total expenditure,0.2,"training on the target minus change of method, from logistic",mean of 4,2.9063042220936977,1.5335414026056893,4.340899908667095
+panels 22 and 23,without total expenditure,0.2,"change of method, any stay, from logistic_rcs",mean of 4,1.4314632735685395,0.10506281273427699,2.61230239648043
+panels 22 and 23,without total expenditure,0.2,"change of method, target, from logistic_rcs",mean of 4,0.3470213996529775,-0.3524865603010579,1.5211158283694013
+panels 22 and 23,without total expenditure,0.2,"training on the target minus change of method, from logistic_rcs",mean of 4,2.8484673221515324,1.4313806969929086,4.072164640920348
+panel 24,without total expenditure,0.2,training on the target,logistic,4.044117647058831,0.8716883503475782,7.339675423964414
+panel 24,without total expenditure,0.2,training on the target,logistic_rcs,4.227941176470584,1.3232741971084931,6.818201789423235
+panel 24,without total expenditure,0.2,"change of method, any stay, from logistic",mean of 4,1.8198529411764501,-0.8880468291250804,4.681283490937708
+panel 24,without total expenditure,0.2,"change of method, target, from logistic",mean of 4,1.8658088235293828,-0.5013841974237342,4.042122600462379
+panel 24,without total expenditure,0.2,"training on the target minus change of method, from logistic",mean of 4,2.2242647058823812,-0.3311219672693888,4.666301730698574
+panel 24,without total expenditure,0.2,"change of method, any stay, from logistic_rcs",mean of 4,2.297794117647059,-0.5743549427754822,5.100123025078578
+panel 24,without total expenditure,0.2,"change of method, target, from logistic_rcs",mean of 4,2.1599264705882386,-0.17855631048192522,4.399024477115784
+panel 24,without total expenditure,0.2,"training on the target minus change of method, from logistic_rcs",mean of 4,1.9301470588235254,-0.9209940626253348,4.631225190092839

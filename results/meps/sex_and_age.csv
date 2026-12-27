@@ -1,0 +1,41 @@
+sample,reference,part,group,people,cases,reached_ref,reached_new,places_ref,places_new,net,net_lo,net_hi
+panels 22 and 23,regression trained on any stay,full,all,21060,1729,905.0,972.0,4212.0,4212.0,67.0,41.0,91.0
+panels 22 and 23,regression trained on any stay,full,women,11330,946,578.0,546.0,3013.0,2438.0,-32.0,-50.0,-15.0
+panels 22 and 23,regression trained on any stay,full,women 18-44,4709,177,61.0,30.0,513.0,146.0,-31.0,-43.0,-20.0
+panels 22 and 23,regression trained on any stay,full,women 45+,6621,769,517.0,516.0,2500.0,2292.0,-1.0,-16.0,13.0
+panels 22 and 23,regression trained on any stay,full,men,9730,783,327.0,426.0,1199.0,1774.0,99.0,80.0,118.0
+panels 22 and 23,regression trained on any stay,recurring,all,21060,1729,905.0,972.0,4212.0,4212.0,51.0,27.0,69.0
+panels 22 and 23,regression trained on any stay,recurring,women,11330,946,578.0,546.0,3013.0,2438.0,-32.0,-46.0,-18.0
+panels 22 and 23,regression trained on any stay,recurring,women 18-44,4709,177,61.0,30.0,513.0,146.0,-26.0,-37.0,-16.980000000000103
+panels 22 and 23,regression trained on any stay,recurring,women 45+,6621,769,517.0,516.0,2500.0,2292.0,-6.0,-15.0,4.0
+panels 22 and 23,regression trained on any stay,recurring,men,9730,783,327.0,426.0,1199.0,1774.0,83.0,63.0,97.0
+panels 22 and 23,mean of the 4 methods trained on any stay,full,all,21060,1729,916.4166666666666,972.0,4212.0,4212.0,55.583333333333336,34.98400297619049,80.1768749999999
+panels 22 and 23,mean of the 4 methods trained on any stay,full,women,11330,946,521.6666666666666,546.0,2711.833333333333,2438.0,24.333333333333332,6.160937499999855,43.97074999999998
+panels 22 and 23,mean of the 4 methods trained on any stay,full,women 18-44,4709,177,64.75,30.0,850.5833333333333,146.0,-34.75,-47.5,-23.736250000000037
+panels 22 and 23,mean of the 4 methods trained on any stay,full,women 45+,6621,769,456.9166666666667,516.0,1861.25,2292.0,59.083333333333336,46.25,75.75624999999997
+panels 22 and 23,mean of the 4 methods trained on any stay,full,men,9730,783,394.75,426.0,1500.1666666666667,1774.0,31.25,20.25,44.475624999999994
+panels 22 and 23,mean of the 4 methods trained on any stay,recurring,all,21060,1729,916.4166666666666,972.0,4212.0,4212.0,26.0,11.748437499999998,40.60374999999989
+panels 22 and 23,mean of the 4 methods trained on any stay,recurring,women,11330,946,521.6666666666666,546.0,2711.833333333333,2438.0,10.5,-2.25,23.0
+panels 22 and 23,mean of the 4 methods trained on any stay,recurring,women 18-44,4709,177,64.75,30.0,850.5833333333333,146.0,-23.5,-33.25,-15.5
+panels 22 and 23,mean of the 4 methods trained on any stay,recurring,women 45+,6621,769,456.9166666666667,516.0,1861.25,2292.0,34.0,25.5,44.3539823656735
+panels 22 and 23,mean of the 4 methods trained on any stay,recurring,men,9730,783,394.75,426.0,1500.1666666666667,1774.0,15.5,8.5,22.56870833333333
+panel 24,regression trained on any stay,full,all,7533,544,277.0,300.0,1506.6000000000001,1506.6000000000001,23.0,8.0,40.0
+panel 24,regression trained on any stay,full,women,4017,294,179.0,171.0,1052.6000000000001,855.0,-8.0,-19.0,2.400000000000091
+panel 24,regression trained on any stay,full,women 18-44,1513,47,11.0,7.0,154.0,46.0,-4.0,-8.0,0.0
+panel 24,regression trained on any stay,full,women 45+,2504,247,168.0,164.0,898.6000000000001,809.0,-4.0,-15.0,6.0
+panel 24,regression trained on any stay,full,men,3516,250,98.0,129.0,454.0,651.6000000000001,31.0,21.0,46.0
+panel 24,regression trained on any stay,recurring,all,7533,544,277.0,300.0,1506.6000000000001,1506.6000000000001,10.0,-2.0,24.0
+panel 24,regression trained on any stay,recurring,women,4017,294,179.0,171.0,1052.6000000000001,855.0,-12.0,-23.0,-2.0
+panel 24,regression trained on any stay,recurring,women 18-44,1513,47,11.0,7.0,154.0,46.0,-3.0,-7.0,0.0
+panel 24,regression trained on any stay,recurring,women 45+,2504,247,168.0,164.0,898.6000000000001,809.0,-9.0,-19.0,1.0
+panel 24,regression trained on any stay,recurring,men,3516,250,98.0,129.0,454.0,651.6000000000001,22.0,13.0,33.0
+panel 24,mean of the 4 methods trained on any stay,full,all,7533,544,282.6,300.0,1506.6000000000001,1506.6000000000001,17.39999999999995,5.5,28.150937499999973
+panel 24,mean of the 4 methods trained on any stay,full,women,4017,294,162.60000000000005,171.0,941.1000000000001,855.0,8.399999999999949,-2.0,16.250416666666663
+panel 24,mean of the 4 methods trained on any stay,full,women 18-44,1513,47,16.75,7.0,283.35,46.0,-9.75,-15.00425,-4.25
+panel 24,mean of the 4 methods trained on any stay,full,women 45+,2504,247,145.85000000000005,164.0,657.7500000000001,809.0,18.14999999999995,8.25,25.5
+panel 24,mean of the 4 methods trained on any stay,full,men,3516,250,120.0,129.0,565.5,651.6000000000001,9.0,2.25,17.121687499999986
+panel 24,mean of the 4 methods trained on any stay,recurring,all,7533,544,282.6,300.0,1506.6000000000001,1506.6000000000001,4.221428571428569,-2.0,10.5
+panel 24,mean of the 4 methods trained on any stay,recurring,women,4017,294,162.60000000000005,171.0,941.1000000000001,855.0,2.5,-2.7525,7.5
+panel 24,mean of the 4 methods trained on any stay,recurring,women 18-44,1513,47,16.75,7.0,283.35,46.0,-4.5,-8.5,-1.5
+panel 24,mean of the 4 methods trained on any stay,recurring,women 45+,2504,247,145.85000000000005,164.0,657.7500000000001,809.0,7.0,2.7493749999999992,12.0
+panel 24,mean of the 4 methods trained on any stay,recurring,men,3516,250,120.0,129.0,565.5,651.6000000000001,1.7214285714285689,-2.25,5.902499999999979

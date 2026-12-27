@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exchange-audit"
+version = "1.0.0"
+description = "An audit of what changes when one prediction model replaces another at a fixed number of places"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Xiaofeng Liu" }]
+keywords = ["clinical prediction models", "model updating", "resource allocation", "predictive multiplicity"]
+dependencies = []
+
+[project.scripts]
+exchange-audit = "exchange_audit.audit:main"
+
+[project.urls]
+Repository = "https://github.com/liu-xiaofeng/exchange-audit"
+
+[tool.setuptools]
+packages = ["exchange_audit"]            # study/ is run from the repository and is not installed

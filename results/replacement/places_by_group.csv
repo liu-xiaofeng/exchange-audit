@@ -1,0 +1,373 @@
+task,rule,kind,set_new,model_new,set_ref,model_ref,attribute,level,people,places_ref,transfer,transfer_lo,transfer_hi,sig,size
+a4_amyloid,primary,algorithm,full,boost,full,logistic,sex,female,1053,215.6,-0.0697155605131065,-0.1087562744004461,-0.0390407138873396,True,0.0697155605131065
+a4_amyloid,primary,algorithm,full,boost,full,logistic,sex,male,740,143.0,0.0697155605131065,0.0390407138873396,0.1087562744004461,True,0.0697155605131065
+a4_amyloid,primary,algorithm,full,boost,full,logistic,age,middle third,597,111.60000000000002,-0.0306748466257668,-0.064138315672058,0.0066926938092581,False,0.0306748466257668
+a4_amyloid,primary,algorithm,full,boost,full,logistic,age,oldest third,598,183.0,-0.0306748466257668,-0.064138315672058,0.0094813162297824,False,0.0306748466257668
+a4_amyloid,primary,algorithm,full,boost,full,logistic,age,youngest third,598,64.0,0.0613496932515337,0.022308979364194,0.0892359174567763,True,0.0613496932515337
+a4_amyloid,primary,algorithm,full,boost,full,logistic,race,Asian,78,9.0,0.0027886224205242,-0.0083658672615727,0.0167317345231455,False,0.0027886224205242
+a4_amyloid,primary,algorithm,full,boost,full,logistic,race,Black,69,12.0,0.0139431121026213,0.0,0.0250976017847183,False,0.0139431121026213
+a4_amyloid,primary,algorithm,full,boost,full,logistic,race,Hispanic,53,12.0,0.0027886224205242,-0.0083658672615727,0.0139431121026213,False,0.0027886224205242
+a4_amyloid,primary,algorithm,full,boost,full,logistic,race,Other,12,1.0,0.0027886224205242,0.0,0.0083658672615727,False,0.0027886224205242
+a4_amyloid,primary,algorithm,full,boost,full,logistic,race,White,1578,323.6,-0.022308979364194,-0.0446179587283881,-0.0027607361963191,True,0.022308979364194
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,sex,female,1053,215.6,0.0055772448410485,-0.0278862242052426,0.0262130507529279,False,0.0055772448410485
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,sex,male,740,143.0,-0.0055772448410485,-0.0262130507529279,0.0278862242052426,False,0.0055772448410485
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,age,middle third,597,111.60000000000002,0.0039040713887339,-0.0239821528165087,0.0345789180145007,False,0.0039040713887339
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,age,oldest third,598,183.0,-0.0306748466257668,-0.0502230897936419,-0.0011154489682096,True,0.0306748466257668
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,age,youngest third,598,64.0,0.0267707752370329,-0.0066926938092581,0.0485359732292246,False,0.0267707752370329
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,race,Asian,78,9.0,0.0,-0.0083658672615727,0.0083658672615727,False,0.0
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,race,Black,69,12.0,-0.0083658672615727,-0.0167317345231455,0.0027886224205242,False,0.0083658672615727
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,race,Hispanic,53,12.0,0.0027886224205242,-0.0027886224205242,0.0100390407138874,False,0.0027886224205242
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,race,Other,12,1.0,0.0,0.0,0.0055772448410485,False,0.0
+a4_amyloid,primary,algorithm,full,resnet,full,logistic,race,White,1578,323.6,0.0055772448410485,-0.0139431121026213,0.0167596207473506,False,0.0055772448410485
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,sex,female,1053,215.6,-0.022308979364194,-0.0585610708310094,0.0055772448410485,False,0.022308979364194
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,sex,male,740,143.0,0.022308979364194,-0.0055772448410485,0.0585610708310094,False,0.022308979364194
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,age,middle third,597,111.60000000000002,-0.0072504182933631,-0.0317902955939765,0.0334634690462911,False,0.0072504182933631
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,age,oldest third,598,183.0,-0.0780814277746793,-0.1115448968209704,-0.0540713887339655,True,0.0780814277746793
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,age,youngest third,598,64.0,0.0853318460680424,0.0474065811489124,0.1160066926938093,True,0.0853318460680424
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,race,Asian,78,9.0,-0.0055772448410485,-0.0139431121026213,0.0044617958728388,False,0.0055772448410485
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,race,Black,69,12.0,0.0083658672615727,-0.0055772448410485,0.022308979364194,False,0.0083658672615727
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,race,Hispanic,53,12.0,0.0083658672615727,-0.0027886224205242,0.0195203569436698,False,0.0083658672615727
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,race,Other,12,1.0,0.0027886224205242,0.0,0.0083658672615727,False,0.0027886224205242
+a4_amyloid,primary,algorithm,full,transformer,full,logistic,race,White,1578,323.6,-0.0139431121026213,-0.0351366424986057,0.0055772448410485,False,0.0139431121026213
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,sex,female,1053,215.6,-0.0468488566648076,-0.0697155605131065,-0.022308979364194,True,0.0468488566648076
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,sex,male,740,143.0,0.0468488566648076,0.022308979364194,0.0697155605131065,True,0.0468488566648076
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,age,middle third,597,111.60000000000002,0.0200780814277746,-0.0044617958728387,0.0446179587283881,False,0.0200780814277746
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,age,oldest third,598,183.0,-0.0390407138873396,-0.0585610708310094,-0.0156069901468674,True,0.0390407138873396
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,age,youngest third,598,64.0,0.018962632459565,-0.0055772448410485,0.0372587841606246,False,0.018962632459565
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,race,Asian,78,9.0,0.0027886224205242,-0.0055772448410485,0.0083658672615727,False,0.0027886224205242
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,race,Black,69,12.0,0.0,-0.0083658672615727,0.0083658672615727,False,0.0
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,race,Hispanic,53,12.0,0.0055772448410485,0.0,0.0150725041829334,False,0.0055772448410485
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,race,Other,12,1.0,0.0,0.0,0.0083658672615727,False,0.0
+a4_amyloid,primary,algorithm,full,tabicl,full,logistic,race,White,1578,323.6,-0.0083658672615727,-0.0250976017847183,0.0055772448410485,False,0.0083658672615727
+diab_readmit,primary,algorithm,full,boost,full,logistic,sex,female,14836,3180.0,0.0085390689199328,-0.0002215155954124,0.0173282360927507,False,0.0085390689199328
+diab_readmit,primary,algorithm,full,boost,full,logistic,sex,male,13153,2417.8,-0.0085390689199328,-0.0173282360927507,0.0002215155954124,False,0.0085390689199328
+diab_readmit,primary,algorithm,full,boost,full,logistic,age,middle third,13360,2716.8,0.031476651541677,0.0225445710814962,0.0405516452892207,True,0.031476651541677
+diab_readmit,primary,algorithm,full,boost,full,logistic,age,oldest third,5249,1909.0,-0.0366572582085819,-0.0451963271285147,-0.0282253742541712,True,0.0366572582085819
+diab_readmit,primary,algorithm,full,boost,full,logistic,age,youngest third,9380,972.0,0.0051806066669048,-0.0018221444138768,0.012504912644253,False,0.0051806066669048
+diab_readmit,primary,algorithm,full,boost,full,logistic,race,AfricanAmerican,5042,848.0,0.0057165314945157,0.0001741755689735,0.012504912644253,True,0.0057165314945157
+diab_readmit,primary,algorithm,full,boost,full,logistic,race,Asian,197,28.0,0.0005359248276108,-0.0010718496552216,0.0021436993104433,False,0.0005359248276108
+diab_readmit,primary,algorithm,full,boost,full,logistic,race,Caucasian,20998,4423.8,-0.0073243059773482,-0.0150416234949444,-0.0003563900103612,True,0.0073243059773482
+diab_readmit,primary,algorithm,full,boost,full,logistic,race,Hispanic,572,83.0,-0.0005359248276108,-0.0026796241380542,0.0017864160920361,False,0.0005359248276108
+diab_readmit,primary,algorithm,full,boost,full,logistic,race,Other,439,73.0,-0.0012504912644253,-0.0035728321840723,0.000893208046018,False,0.0012504912644253
+diab_readmit,primary,algorithm,full,resnet,full,logistic,sex,female,14836,3180.0,0.0310479116795884,0.0239022473114438,0.039875486798385,True,0.0310479116795884
+diab_readmit,primary,algorithm,full,resnet,full,logistic,sex,male,13153,2417.8,-0.0310479116795884,-0.039875486798385,-0.0239022473114438,True,0.0310479116795884
+diab_readmit,primary,algorithm,full,resnet,full,logistic,age,middle third,13360,2716.8,0.0144699703454928,0.0057129586623316,0.0227258923148379,True,0.0144699703454928
+diab_readmit,primary,algorithm,full,resnet,full,logistic,age,oldest third,5249,1909.0,-0.0493050841401979,-0.0573082282325199,-0.040512344135196,True,0.0493050841401979
+diab_readmit,primary,algorithm,full,resnet,full,logistic,age,youngest third,9380,972.0,0.034835113794705,0.0275108078173568,0.0414448533352388,True,0.034835113794705
+diab_readmit,primary,algorithm,full,resnet,full,logistic,race,AfricanAmerican,5042,848.0,0.0148272535639001,0.0094680052877916,0.0207224266676194,True,0.0148272535639001
+diab_readmit,primary,algorithm,full,resnet,full,logistic,race,Asian,197,28.0,0.0001786416092036,-0.0012504912644253,0.0016077744828325,False,0.0001786416092036
+diab_readmit,primary,algorithm,full,resnet,full,logistic,race,Caucasian,20998,4423.8,-0.016256386437529,-0.0228303976562221,-0.0096466468969952,True,0.016256386437529
+diab_readmit,primary,algorithm,full,resnet,full,logistic,race,Hispanic,572,83.0,0.0014291328736289,-0.0007145664368144,0.0037514737932759,False,0.0014291328736289
+diab_readmit,primary,algorithm,full,resnet,full,logistic,race,Other,439,73.0,0.0007145664368144,-0.0012504912644253,0.0026796241380542,False,0.0007145664368144
+diab_readmit,primary,algorithm,full,transformer,full,logistic,sex,female,14836,3180.0,0.0212226231733895,0.0144315623995141,0.0285835506806245,True,0.0212226231733895
+diab_readmit,primary,algorithm,full,transformer,full,logistic,sex,male,13153,2417.8,-0.0212226231733895,-0.0285835506806245,-0.0144315623995141,True,0.0212226231733895
+diab_readmit,primary,algorithm,full,transformer,full,logistic,age,middle third,13360,2716.8,0.0141126871270856,0.0064668262531708,0.0214369931044338,True,0.0141126871270856
+diab_readmit,primary,algorithm,full,transformer,full,logistic,age,oldest third,5249,1909.0,-0.0064310979313301,-0.0123271642430955,0.0003956911643859,False,0.0064310979313301
+diab_readmit,primary,algorithm,full,transformer,full,logistic,age,youngest third,9380,972.0,-0.0076815891957554,-0.0142949015684733,-0.0016077744828325,True,0.0076815891957554
+diab_readmit,primary,algorithm,full,transformer,full,logistic,race,AfricanAmerican,5042,848.0,0.0003215548965665,-0.0051806066669048,0.005537889885312,False,0.0003215548965665
+diab_readmit,primary,algorithm,full,transformer,full,logistic,race,Asian,197,28.0,-0.0001786416092036,-0.0014291328736289,0.0010718496552216,False,0.0001786416092036
+diab_readmit,primary,algorithm,full,transformer,full,logistic,race,Caucasian,20998,4423.8,-0.0013934045517882,-0.0071099360463039,0.0051806066669048,False,0.0013934045517882
+diab_readmit,primary,algorithm,full,transformer,full,logistic,race,Hispanic,572,83.0,0.0005359248276108,-0.0014291328736289,0.0026796241380542,False,0.0005359248276108
+diab_readmit,primary,algorithm,full,transformer,full,logistic,race,Other,439,73.0,0.0010718496552216,-0.0007145664368144,0.0026796241380542,False,0.0010718496552216
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,sex,female,14836,3180.0,0.0046327723986804,-0.0031093688591946,0.014457697245463,False,0.0046327723986804
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,sex,male,13153,2417.8,-0.0046327723986804,-0.014457697245463,0.0031093688591946,False,0.0046327723986804
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,age,middle third,13360,2716.8,0.035871235128086,0.0271519933851564,0.044447062994528,True,0.035871235128086
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,age,oldest third,5249,1909.0,-0.0543546869603534,-0.0627394690771374,-0.0457954020019042,True,0.0543546869603534
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,age,youngest third,9380,972.0,0.0184834518322674,0.0110757797706241,0.0258677516167065,True,0.0184834518322674
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,race,AfricanAmerican,5042,848.0,0.0090630843069301,0.0033655109871112,0.0150526730038901,True,0.0090630843069301
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,race,Asian,197,28.0,0.0,-0.0014291328736289,0.0014291328736289,False,0.0
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,race,Caucasian,20998,4423.8,-0.0120523539009372,-0.0187330493473085,-0.0052048694454639,True,0.0120523539009372
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,race,Hispanic,572,83.0,0.0026319863755999,0.0003572832184072,0.0049481965604134,True,0.0026319863755999
+diab_readmit,primary,algorithm,full,tabicl,full,logistic,race,Other,439,73.0,0.0010718496552216,-0.000894263655527,0.0033941905748686,False,0.0010718496552216
+gusto_mort,primary,algorithm,full,boost,full,logistic,sex,female,4047,1564.0,-0.0095865787896944,-0.0191731575793888,0.0008987417615338,False,0.0095865787896944
+gusto_mort,primary,algorithm,full,boost,full,logistic,sex,male,12643,1774.0,0.0095865787896944,-0.0008987417615338,0.0191731575793888,False,0.0095865787896944
+gusto_mort,primary,algorithm,full,boost,full,logistic,age,middle third,5564,532.0,-0.0161773517076093,-0.0254643499101258,-0.0068903535050928,True,0.0161773517076093
+gusto_mort,primary,algorithm,full,boost,full,logistic,age,oldest third,5560,2738.0,0.0041941282204913,-0.0053924505692031,0.0134811264230077,False,0.0041941282204913
+gusto_mort,primary,algorithm,full,boost,full,logistic,age,youngest third,5566,68.0,0.011983223487118,0.0071899340922708,0.0167765128819652,True,0.011983223487118
+gusto_mort,primary,algorithm,full,resnet,full,logistic,sex,female,4047,1564.0,0.0149790293588975,0.0071899340922708,0.023966446974236,True,0.0149790293588975
+gusto_mort,primary,algorithm,full,resnet,full,logistic,sex,male,12643,1774.0,-0.0149790293588975,-0.023966446974236,-0.0071899340922708,True,0.0149790293588975
+gusto_mort,primary,algorithm,full,resnet,full,logistic,age,middle third,5564,532.0,-0.0032953864589574,-0.0095865787896944,0.0047932893948472,False,0.0032953864589574
+gusto_mort,primary,algorithm,full,resnet,full,logistic,age,oldest third,5560,2738.0,-0.0014979029358897,-0.0101932294787297,0.0048007789095266,False,0.0014979029358897
+gusto_mort,primary,algorithm,full,resnet,full,logistic,age,youngest third,5566,68.0,0.0047932893948472,0.0020970641102456,0.0080886758538046,True,0.0047932893948472
+gusto_mort,primary,algorithm,full,transformer,full,logistic,sex,female,4047,1564.0,0.0071899340922708,-0.0002995805871779,0.0155781905332534,False,0.0071899340922708
+gusto_mort,primary,algorithm,full,transformer,full,logistic,sex,male,12643,1774.0,-0.0071899340922708,-0.0155781905332534,0.0002995805871779,False,0.0071899340922708
+gusto_mort,primary,algorithm,full,transformer,full,logistic,age,middle third,5564,532.0,-0.01168364289994,-0.017974835230677,-0.0038870581186339,True,0.01168364289994
+gusto_mort,primary,algorithm,full,transformer,full,logistic,age,oldest third,5560,2738.0,-0.0020970641102456,-0.0098861593768723,0.0047932893948472,False,0.0020970641102456
+gusto_mort,primary,algorithm,full,transformer,full,logistic,age,youngest third,5566,68.0,0.0137807070101857,0.0092869982025164,0.0176752546434991,True,0.0137807070101857
+gusto_mort,primary,algorithm,full,tabicl,full,logistic,sex,female,4047,1564.0,0.0032953864589574,-0.0047932893948472,0.0121355102856001,False,0.0032953864589574
+gusto_mort,primary,algorithm,full,tabicl,full,logistic,sex,male,12643,1774.0,-0.0032953864589574,-0.0121355102856001,0.0047932893948472,False,0.0032953864589574
+gusto_mort,primary,algorithm,full,tabicl,full,logistic,age,middle third,5564,532.0,-0.0089874176153385,-0.0161773517076093,-0.0012713451168364,True,0.0089874176153385
+gusto_mort,primary,algorithm,full,tabicl,full,logistic,age,oldest third,5560,2738.0,-0.0026962252846015,-0.0104853205512282,0.0044937088076692,False,0.0026962252846015
+gusto_mort,primary,algorithm,full,tabicl,full,logistic,age,youngest third,5566,68.0,0.01168364289994,0.0077890952666267,0.0161773517076093,True,0.01168364289994
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,sex,female,1085,230.0,-0.0517241379310344,-0.0804597701149425,-0.0086206896551724,True,0.0517241379310344
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,sex,male,655,118.0,0.0517241379310344,0.0086206896551724,0.0804597701149425,True,0.0517241379310344
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,age,middle third,580,57.0,-0.028735632183908,-0.0632183908045977,0.0057471264367816,False,0.028735632183908
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,age,oldest third,580,284.0,0.0201149425287356,-0.014367816091954,0.057471264367816,False,0.0201149425287356
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,age,youngest third,580,7.0,0.0086206896551724,-0.014367816091954,0.028735632183908,False,0.0086206896551724
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,race,Black,661,122.0,-0.0086206896551724,-0.0488505747126436,0.0316091954022988,False,0.0086206896551724
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,race,Hispanic,564,73.0,-0.0028735632183908,-0.0402298850574712,0.0316091954022988,False,0.0028735632183908
+habshd_amyloid,primary,algorithm,full,boost,full,logistic,race,White,515,153.0,0.0114942528735632,-0.0258620689655172,0.0517241379310344,False,0.0114942528735632
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,sex,female,1085,230.0,0.0229885057471264,0.0028735632183908,0.0517241379310344,True,0.0229885057471264
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,sex,male,655,118.0,-0.0229885057471264,-0.0517241379310344,-0.0028735632183908,True,0.0229885057471264
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,age,middle third,580,57.0,0.0172413793103448,-0.014367816091954,0.0459770114942528,False,0.0172413793103448
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,age,oldest third,580,284.0,-0.0114942528735632,-0.0402298850574712,0.0201149425287356,False,0.0114942528735632
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,age,youngest third,580,7.0,-0.0057471264367816,-0.014367816091954,0.0,False,0.0057471264367816
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,race,Black,661,122.0,0.0,-0.0229885057471264,0.0316810344827582,False,0.0
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,race,Hispanic,564,73.0,0.0,-0.0316091954022988,0.0201149425287356,False,0.0
+habshd_amyloid,primary,algorithm,full,resnet,full,logistic,race,White,515,153.0,0.0,-0.028735632183908,0.0258620689655172,False,0.0
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,sex,female,1085,230.0,0.0028735632183908,-0.0258620689655172,0.0344827586206896,False,0.0028735632183908
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,sex,male,655,118.0,-0.0028735632183908,-0.0344827586206896,0.0258620689655172,False,0.0028735632183908
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,age,middle third,580,57.0,-0.0344827586206896,-0.0718390804597701,-0.0057471264367816,True,0.0344827586206896
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,age,oldest third,580,284.0,0.0517241379310344,0.0201149425287356,0.0862068965517241,True,0.0517241379310344
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,age,youngest third,580,7.0,-0.0172413793103448,-0.0316091954022988,-0.0028735632183908,True,0.0172413793103448
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,race,Black,661,122.0,-0.0114942528735632,-0.0373563218390804,0.0201149425287356,False,0.0114942528735632
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,race,Hispanic,564,73.0,-0.0028735632183908,-0.0288074712643678,0.0258620689655172,False,0.0028735632183908
+habshd_amyloid,primary,algorithm,full,transformer,full,logistic,race,White,515,153.0,0.014367816091954,-0.0172413793103448,0.0402298850574712,False,0.014367816091954
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,sex,female,1085,230.0,-0.0373563218390804,-0.0660919540229885,-0.0017241379310344,True,0.0373563218390804
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,sex,male,655,118.0,0.0373563218390804,0.0017241379310344,0.0660919540229885,True,0.0373563218390804
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,age,middle third,580,57.0,0.0172413793103448,-0.014367816091954,0.0488505747126436,False,0.0172413793103448
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,age,oldest third,580,284.0,0.0,-0.0344827586206896,0.0316091954022988,False,0.0
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,age,youngest third,580,7.0,-0.0172413793103448,-0.0316091954022988,-0.0028735632183908,True,0.0172413793103448
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,race,Black,661,122.0,0.0028735632183908,-0.028735632183908,0.0345114942528734,False,0.0028735632183908
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,race,Hispanic,564,73.0,-0.0258620689655172,-0.0545977011494252,0.0,False,0.0258620689655172
+habshd_amyloid,primary,algorithm,full,tabicl,full,logistic,race,White,515,153.0,0.0229885057471264,-0.0057471264367816,0.0545977011494252,False,0.0229885057471264
+ideas_amyloid,single,algorithm,full,boost,full,logistic,sex,female,3626,824.0,0.0124045801526717,-0.0095860132694771,0.0377346813671033,False,0.0124045801526717
+ideas_amyloid,single,algorithm,full,boost,full,logistic,sex,male,3709,643.2,-0.0124045801526717,-0.0376076744655542,0.0103349437680146,False,0.0124045801526717
+ideas_amyloid,single,algorithm,full,boost,full,logistic,age,middle third,2483,477.0,0.0224918211559432,0.0065418502176347,0.0389647635573656,True,0.0224918211559432
+ideas_amyloid,single,algorithm,full,boost,full,logistic,age,oldest third,2233,627.0,-0.0654307524536532,-0.0837883440345167,-0.0478868482723054,True,0.0654307524536532
+ideas_amyloid,single,algorithm,full,boost,full,logistic,age,youngest third,2620,363.2000000000001,0.0429389312977099,0.0245455922497372,0.0642046506421786,True,0.0429389312977099
+ideas_amyloid,single,algorithm,full,boost,full,logistic,race,Asian,100,22.0,-0.0027262813522355,-0.0078859065600824,0.0013627829656303,False,0.0027262813522355
+ideas_amyloid,single,algorithm,full,boost,full,logistic,race,Black,222,46.0,-0.0013631406761177,-0.0072077773345482,0.0031441559841761,False,0.0013631406761177
+ideas_amyloid,single,algorithm,full,boost,full,logistic,race,Hispanic,266,55.0,0.0,-0.0074213821265776,0.0081506430219641,False,0.0
+ideas_amyloid,single,algorithm,full,boost,full,logistic,race,Other,21,5.0,-0.0006815703380588,-0.0020883805054105,0.0026252014337604,False,0.0006815703380588
+ideas_amyloid,single,algorithm,full,boost,full,logistic,race,White,6507,1305.2,0.0061341330425299,-0.0076744849424562,0.0164030151309968,False,0.0061341330425299
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,sex,female,3626,824.0,0.0034078516902944,-0.0124723004913796,0.0222009409649549,False,0.0034078516902944
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,sex,male,3709,643.2,-0.0040894220283533,-0.02244222419701,0.0123032624863976,False,0.0040894220283533
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,age,middle third,2483,477.0,0.0088604143947655,-0.0067792110057423,0.0238174292780776,False,0.0088604143947655
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,age,oldest third,2233,627.0,-0.0197655398037077,-0.0365478437077803,-0.0062136126077076,True,0.0197655398037077
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,age,youngest third,2620,363.2000000000001,0.0109051254089422,-0.0011046859203943,0.0292087592639916,False,0.0109051254089422
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,race,Asian,100,22.0,-0.0034078516902944,-0.0073475472569177,0.0007266438515465,False,0.0034078516902944
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,race,Black,222,46.0,-0.0034078516902944,-0.0122619193350285,0.0033729533470633,False,0.0034078516902944
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,race,Hispanic,266,55.0,0.0061341330425299,-0.0009006992220617,0.0146579020123568,False,0.0061341330425299
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,race,Other,21,5.0,-0.0006815703380588,-0.0020498385876233,0.0025259302773177,False,0.0006815703380588
+ideas_amyloid,single,algorithm,full,resnet,full,logistic,race,White,6507,1305.2,0.0013631406761177,-0.0131161598494102,0.0120343508354266,False,0.0013631406761177
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,sex,female,3626,824.0,0.0102235550708833,-0.007716879020388,0.0326945019641066,False,0.0102235550708833
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,sex,male,3709,643.2,-0.0102235550708833,-0.0324215873897037,0.0078318521928745,False,0.0102235550708833
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,age,middle third,2483,477.0,0.0340785169029443,0.0154298827810959,0.0512518502677774,True,0.0340785169029443
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,age,oldest third,2233,627.0,-0.0163576881134133,-0.0359097820867102,-0.0023806328657133,True,0.0163576881134133
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,age,youngest third,2620,363.2000000000001,-0.017720828789531,-0.030461496574776,0.0023627260069751,False,0.017720828789531
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,race,Asian,100,22.0,-0.0047709923664122,-0.0086250801808755,-0.0006517846394606,True,0.0047709923664122
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,race,Black,222,46.0,0.0006815703380588,-0.0065607443751734,0.0051433961419353,False,0.0006815703380588
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,race,Hispanic,266,55.0,-0.0006815703380588,-0.007639215904726,0.0048255233740215,False,0.0006815703380588
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,race,Other,21,5.0,-0.0006815703380588,-0.0021309996561313,0.0018174978608595,False,0.0006815703380588
+ideas_amyloid,single,algorithm,full,transformer,full,logistic,race,White,6507,1305.2,0.0054525627044711,-0.004946007414962,0.0176128046826477,False,0.0054525627044711
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,sex,female,3626,824.0,0.0193020719738277,-0.0023040536196476,0.044225831848176,False,0.0193020719738277
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,sex,male,3709,643.2,-0.0193020719738277,-0.0442258318481761,0.0026205285846732,False,0.0193020719738277
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,age,middle third,2483,477.0,0.0204471101417666,0.0013476096927248,0.0380839273559017,True,0.0204471101417666
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,age,oldest third,2233,627.0,-0.0658942202835332,-0.0837708640684621,-0.0505048930703544,True,0.0658942202835332
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,age,youngest third,2620,363.2000000000001,0.0454471101417666,0.030427481745233,0.066051415327567,True,0.0454471101417666
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,race,Asian,100,22.0,-0.0054525627044711,-0.0102525655812853,-0.0006503772021811,True,0.0054525627044711
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,race,Black,222,46.0,-0.0020447110141766,-0.0077698438620174,0.0029350339391044,False,0.0020447110141766
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,race,Hispanic,266,55.0,-0.0040894220283533,-0.0105271658460351,0.0024175986925294,False,0.0040894220283533
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,race,Other,21,5.0,-0.0013631406761177,-0.0031741421907801,0.0021691278850721,False,0.0013631406761177
+ideas_amyloid,single,algorithm,full,tabicl,full,logistic,race,White,6507,1305.2,0.0102235550708833,-0.0040484211055682,0.0196709919329141,False,0.0102235550708833
+meps_admit,primary,algorithm,full,boost,full,logistic,sex,female,11330,3013.0,-0.0586419753086419,-0.0678578060417614,-0.0477715158033674,True,0.0586419753086419
+meps_admit,primary,algorithm,full,boost,full,logistic,sex,male,9730,1199.0,0.0586419753086419,0.0477715158033674,0.0678578060417614,True,0.0586419753086419
+meps_admit,primary,algorithm,full,boost,full,logistic,age,middle third,6928,1046.0,-0.0909306742640076,-0.1009982806011775,-0.0815235254479283,True,0.0909306742640076
+meps_admit,primary,algorithm,full,boost,full,logistic,age,oldest third,6829,2696.0,0.0075973409306742,-0.0031154803095493,0.0208743747555684,False,0.0075973409306742
+meps_admit,primary,algorithm,full,boost,full,logistic,age,youngest third,7303,470.0,0.0833333333333333,0.0697763385388113,0.0963598807740192,True,0.0833333333333333
+meps_admit,primary,algorithm,full,boost,full,logistic,race,Hispanic,4429,608.0,-0.0109211775878442,-0.0207767910232992,-0.0009631681078171,True,0.0109211775878442
+meps_admit,primary,algorithm,full,boost,full,logistic,race,non-Hispanic Asian,1103,90.0,0.0026115859449192,-0.0025571239147156,0.0081588792653334,False,0.0026115859449192
+meps_admit,primary,algorithm,full,boost,full,logistic,race,non-Hispanic Black,3080,782.0,-0.0275403608736942,-0.0354701790281259,-0.018834684501617,True,0.0275403608736942
+meps_admit,primary,algorithm,full,boost,full,logistic,race,non-Hispanic White,11794,2576.0,0.0379867046533713,0.0255041848890469,0.0493595729066976,True,0.0379867046533713
+meps_admit,primary,algorithm,full,boost,full,logistic,race,non-Hispanic other or multiple,654,156.0,-0.0021367521367521,-0.0062110159043159,0.0012214297248579,False,0.0021367521367521
+meps_admit,primary,algorithm,full,resnet,full,logistic,sex,female,11330,3013.0,-0.0845204178537511,-0.0936131373812821,-0.0740997697606813,True,0.0845204178537511
+meps_admit,primary,algorithm,full,resnet,full,logistic,sex,male,9730,1199.0,0.0845204178537511,0.0740997697606813,0.093613137381282,True,0.0845204178537511
+meps_admit,primary,algorithm,full,resnet,full,logistic,age,middle third,6928,1046.0,-0.0883190883190883,-0.0989491160590335,-0.0779934040595018,True,0.0883190883190883
+meps_admit,primary,algorithm,full,resnet,full,logistic,age,oldest third,6829,2696.0,0.0156695156695156,0.0039452128333587,0.0282886766939215,True,0.0156695156695156
+meps_admit,primary,algorithm,full,resnet,full,logistic,age,youngest third,7303,470.0,0.0726495726495726,0.059581590849104,0.0854386688659163,True,0.0726495726495726
+meps_admit,primary,algorithm,full,resnet,full,logistic,race,Hispanic,4429,608.0,-0.0113960113960113,-0.0205221566509584,-0.002410650435493,True,0.0113960113960113
+meps_admit,primary,algorithm,full,resnet,full,logistic,race,non-Hispanic Asian,1103,90.0,0.0037986704653371,-0.001166196274955,0.0085165029753716,False,0.0037986704653371
+meps_admit,primary,algorithm,full,resnet,full,logistic,race,non-Hispanic Black,3080,782.0,-0.0185185185185185,-0.0271805805235356,-0.0097851688363704,True,0.0185185185185185
+meps_admit,primary,algorithm,full,resnet,full,logistic,race,non-Hispanic White,11794,2576.0,0.0273029439696106,0.0163718680567763,0.038267010766068,True,0.0273029439696106
+meps_admit,primary,algorithm,full,resnet,full,logistic,race,non-Hispanic other or multiple,654,156.0,-0.0011870845204178,-0.0053919074484829,0.0030315433617479,False,0.0011870845204178
+meps_admit,primary,algorithm,full,transformer,full,logistic,sex,female,11330,3013.0,-0.0686134852801519,-0.077908561522321,-0.0568830587372247,True,0.0686134852801519
+meps_admit,primary,algorithm,full,transformer,full,logistic,sex,male,9730,1199.0,0.0686134852801519,0.0568830587372247,0.077908561522321,True,0.0686134852801519
+meps_admit,primary,algorithm,full,transformer,full,logistic,age,middle third,6928,1046.0,-0.1028015194681861,-0.1134176082073968,-0.0922255199798797,True,0.1028015194681861
+meps_admit,primary,algorithm,full,transformer,full,logistic,age,oldest third,6829,2696.0,0.0026115859449192,-0.0100184051286292,0.0150157588160245,False,0.0026115859449192
+meps_admit,primary,algorithm,full,transformer,full,logistic,age,youngest third,7303,470.0,0.1001899335232668,0.0870835698549571,0.1140892108833631,True,0.1001899335232668
+meps_admit,primary,algorithm,full,transformer,full,logistic,race,Hispanic,4429,608.0,-0.0104463437796771,-0.019288815355256,0.000488385666732,False,0.0104463437796771
+meps_admit,primary,algorithm,full,transformer,full,logistic,race,non-Hispanic Asian,1103,90.0,0.0021367521367521,-0.0025870412093827,0.0073764007115605,False,0.0021367521367521
+meps_admit,primary,algorithm,full,transformer,full,logistic,race,non-Hispanic Black,3080,782.0,-0.0201804368471035,-0.0293036712002043,-0.0110347129215023,True,0.0201804368471035
+meps_admit,primary,algorithm,full,transformer,full,logistic,race,non-Hispanic White,11794,2576.0,0.0284900284900284,0.0149924973353918,0.0401381445578993,True,0.0284900284900284
+meps_admit,primary,algorithm,full,transformer,full,logistic,race,non-Hispanic other or multiple,654,156.0,0.0,-0.0049799239653254,0.0040328885031439,False,0.0
+meps_admit,primary,algorithm,full,tabicl,full,logistic,sex,female,11330,3013.0,-0.0742323520101297,-0.0840744262648047,-0.0635580694111617,True,0.0742323520101297
+meps_admit,primary,algorithm,full,tabicl,full,logistic,sex,male,9730,1199.0,0.0742323520101297,0.0635580694111617,0.0840744262648047,True,0.0742323520101297
+meps_admit,primary,algorithm,full,tabicl,full,logistic,age,middle third,6928,1046.0,-0.0831750553972776,-0.0938328967836459,-0.0725386198932191,True,0.0831750553972776
+meps_admit,primary,algorithm,full,tabicl,full,logistic,age,oldest third,6829,2696.0,-0.0128205128205128,-0.0250569864750383,-0.0004497611938935,True,0.0128205128205128
+meps_admit,primary,algorithm,full,tabicl,full,logistic,age,youngest third,7303,470.0,0.0959955682177904,0.0825729284651448,0.1097078502306669,True,0.0959955682177904
+meps_admit,primary,algorithm,full,tabicl,full,logistic,race,Hispanic,4429,608.0,-0.0129787907565685,-0.0231807042595424,-0.0028438206969432,True,0.0129787907565685
+meps_admit,primary,algorithm,full,tabicl,full,logistic,race,non-Hispanic Asian,1103,90.0,0.0021367521367521,-0.0026916404449254,0.0071604473597948,False,0.0021367521367521
+meps_admit,primary,algorithm,full,tabicl,full,logistic,race,non-Hispanic Black,3080,782.0,-0.022079772079772,-0.0306315127616678,-0.0139116294386765,True,0.022079772079772
+meps_admit,primary,algorithm,full,tabicl,full,logistic,race,non-Hispanic White,11794,2576.0,0.0350585628363406,0.0222489255758994,0.0471207996499113,True,0.0350585628363406
+meps_admit,primary,algorithm,full,tabicl,full,logistic,race,non-Hispanic other or multiple,654,156.0,-0.0021367521367521,-0.0064322246307239,0.0025183598903497,False,0.0021367521367521
+nacc_dem,single,algorithm,full,boost,full,logistic,sex,female,1860,299.6,0.0095222185098563,-0.009780487143476,0.0257951165896172,False,0.0095222185098563
+nacc_dem,single,algorithm,full,boost,full,logistic,sex,male,1133,299.0,-0.0095222185098563,-0.0257951165896172,0.009780487143476,False,0.0095222185098563
+nacc_dem,single,algorithm,full,boost,full,logistic,age,middle third,925,155.0,-0.0033411293017039,-0.0147495023108834,0.0332643791878401,False,0.0033411293017039
+nacc_dem,single,algorithm,full,boost,full,logistic,age,oldest third,960,296.6,0.0,-0.0394364251002437,0.0220015103388141,False,0.0
+nacc_dem,single,algorithm,full,boost,full,logistic,age,youngest third,1108,147.0,0.0033411293017039,-0.0209958629091649,0.0210944774115786,False,0.0033411293017039
+nacc_dem,single,algorithm,full,resnet,full,logistic,sex,female,1860,299.6,0.0200467758102238,-0.011186488986405,0.0325483337460643,False,0.0200467758102238
+nacc_dem,single,algorithm,full,resnet,full,logistic,sex,male,1133,299.0,-0.0200467758102238,-0.0325483337460643,0.011186488986405,False,0.0200467758102238
+nacc_dem,single,algorithm,full,resnet,full,logistic,age,middle third,925,155.0,-0.0190444370197126,-0.0227005170029197,0.0175382264488795,False,0.0190444370197126
+nacc_dem,single,algorithm,full,resnet,full,logistic,age,oldest third,960,296.6,-0.0010023387905112,-0.0415034583194653,0.0171823767465217,False,0.0010023387905112
+nacc_dem,single,algorithm,full,resnet,full,logistic,age,youngest third,1108,147.0,0.0200467758102238,-0.0156651118878636,0.0333450677703325,False,0.0200467758102238
+nacc_dem,single,algorithm,full,transformer,full,logistic,sex,female,1860,299.6,0.0273972602739725,0.0070764146359497,0.0413052804720884,True,0.0273972602739725
+nacc_dem,single,algorithm,full,transformer,full,logistic,sex,male,1133,299.0,-0.0273972602739725,-0.0413052804720884,-0.0070764146359497,True,0.0273972602739725
+nacc_dem,single,algorithm,full,transformer,full,logistic,age,middle third,925,155.0,-0.0073504844637487,-0.0129370694945783,0.0289870380363026,False,0.0073504844637487
+nacc_dem,single,algorithm,full,transformer,full,logistic,age,oldest third,960,296.6,-0.0093551620447711,-0.0370390587093643,0.0191465580551472,False,0.0093551620447711
+nacc_dem,single,algorithm,full,transformer,full,logistic,age,youngest third,1108,147.0,0.0167056465085198,-0.0219993326684061,0.0220164387035799,False,0.0167056465085198
+nacc_dem,single,algorithm,full,tabicl,full,logistic,sex,female,1860,299.6,0.0204922597171176,-0.002502502600104,0.0342242560771447,False,0.0204922597171176
+nacc_dem,single,algorithm,full,tabicl,full,logistic,sex,male,1133,299.0,-0.0204922597171176,-0.0342242560771447,0.0025025026001039,False,0.0204922597171176
+nacc_dem,single,algorithm,full,tabicl,full,logistic,age,middle third,925,155.0,-0.0033411293017039,-0.0112384111020549,0.0312509777847309,False,0.0033411293017039
+nacc_dem,single,algorithm,full,tabicl,full,logistic,age,oldest third,960,296.6,-0.0148123399042209,-0.0448114493605636,0.018659070860113,False,0.0148123399042209
+nacc_dem,single,algorithm,full,tabicl,full,logistic,age,youngest third,1108,147.0,0.0181534692059249,-0.0169570358268027,0.0283615307825258,False,0.0181534692059249
+nacc_dem,single,algorithm,full,boost,full,logistic,race,Asian,55,14.0,0.0016705646508519,-0.0021518828380054,0.0067777814298787,False,0.0016705646508519
+nacc_dem,single,algorithm,full,boost,full,logistic,race,Black,442,82.0,0.0016705646508519,-0.0201700341022912,0.018293621788945,False,0.0016705646508519
+nacc_dem,single,algorithm,full,boost,full,logistic,race,Hispanic,153,50.60000000000002,0.0006682258603407,-0.009897680084132,0.0154476612008654,False,0.0006682258603407
+nacc_dem,single,algorithm,full,boost,full,logistic,race,Other or multiple,105,33.0,0.0033411293017039,-0.0088384733089647,0.0094314756641269,False,0.0033411293017039
+nacc_dem,single,algorithm,full,boost,full,logistic,race,White,2233,417.0,-0.0073504844637487,-0.0248564131335234,0.0195614213230438,False,0.0073504844637487
+nacc_dem,single,algorithm,full,resnet,full,logistic,race,Asian,55,14.0,0.0033411293017039,-0.0038948451415073,0.0088967971530249,False,0.0033411293017039
+nacc_dem,single,algorithm,full,resnet,full,logistic,race,Black,442,82.0,0.0116939525559639,-0.0076104225004475,0.0215585393139928,False,0.0116939525559639
+nacc_dem,single,algorithm,full,resnet,full,logistic,race,Hispanic,153,50.60000000000002,-0.0076845973939191,-0.0185647876300482,0.0027447643709433,False,0.0076845973939191
+nacc_dem,single,algorithm,full,resnet,full,logistic,race,Other or multiple,105,33.0,0.0016705646508519,-0.0082918739635157,0.0111154339286869,False,0.0016705646508519
+nacc_dem,single,algorithm,full,resnet,full,logistic,race,White,2233,417.0,-0.0090210491146006,-0.0218232247852296,0.0179859057779954,False,0.0090210491146006
+nacc_dem,single,algorithm,full,transformer,full,logistic,race,Asian,55,14.0,0.0,-0.0043253531359067,0.0045524557625327,False,0.0
+nacc_dem,single,algorithm,full,transformer,full,logistic,race,Black,442,82.0,0.0100233879051119,-0.0108342361863488,0.0158736072670498,False,0.0100233879051119
+nacc_dem,single,algorithm,full,transformer,full,logistic,race,Hispanic,153,50.60000000000002,-0.0010023387905112,-0.0045871910440305,0.0139277383245765,False,0.0010023387905112
+nacc_dem,single,algorithm,full,transformer,full,logistic,race,Other or multiple,105,33.0,0.0016705646508519,-0.0039535461776403,0.0110431737817108,False,0.0016705646508519
+nacc_dem,single,algorithm,full,transformer,full,logistic,race,White,2233,417.0,-0.0106916137654526,-0.0236665161637814,0.0058322075869304,False,0.0106916137654526
+nacc_dem,single,algorithm,full,tabicl,full,logistic,race,Asian,55,14.0,0.0016705646508519,0.0,0.0062579202399994,False,0.0016705646508519
+nacc_dem,single,algorithm,full,tabicl,full,logistic,race,Black,442,82.0,-0.0016705646508519,-0.0136255320312655,0.0197569029532263,False,0.0016705646508519
+nacc_dem,single,algorithm,full,tabicl,full,logistic,race,Hispanic,153,50.60000000000002,0.0056799198128967,-0.0069693862068593,0.0160951676789181,False,0.0056799198128967
+nacc_dem,single,algorithm,full,tabicl,full,logistic,race,Other or multiple,105,33.0,0.0016705646508519,-0.0093706535372016,0.0073279759395047,False,0.0016705646508519
+nacc_dem,single,algorithm,full,tabicl,full,logistic,race,White,2233,417.0,-0.0090210491146006,-0.0287311774131506,0.0131482620448238,False,0.0090210491146006
+nacc_faq,single,algorithm,full,boost,full,logistic,sex,female,1322,217.0,0.0329113924050632,0.0008060918313623,0.0528075360516369,True,0.0329113924050632
+nacc_faq,single,algorithm,full,boost,full,logistic,sex,male,653,178.0,-0.0329113924050632,-0.0528075360516369,-0.0008060918313623,True,0.0329113924050632
+nacc_faq,single,algorithm,full,boost,full,logistic,age,middle third,692,96.0,0.0278481012658227,-0.0080172441657509,0.0536951013513512,False,0.0278481012658227
+nacc_faq,single,algorithm,full,boost,full,logistic,age,oldest third,568,218.0,-0.0050632911392405,-0.0481626809938166,0.0324842542235627,False,0.0050632911392405
+nacc_faq,single,algorithm,full,boost,full,logistic,age,youngest third,715,81.0,-0.0227848101265822,-0.0505469017775691,0.0093877001464856,False,0.0227848101265822
+nacc_faq,single,algorithm,full,resnet,full,logistic,sex,female,1322,217.0,0.0632911392405063,0.0324675324675324,0.1026618792658709,True,0.0632911392405063
+nacc_faq,single,algorithm,full,resnet,full,logistic,sex,male,653,178.0,-0.0632911392405063,-0.1026618792658709,-0.0324675324675324,True,0.0632911392405063
+nacc_faq,single,algorithm,full,resnet,full,logistic,age,middle third,692,96.0,0.020253164556962,-0.0343840298331334,0.025261464912926,False,0.020253164556962
+nacc_faq,single,algorithm,full,resnet,full,logistic,age,oldest third,568,218.0,-0.0075949367088607,-0.0389420681907043,0.0434944469375335,False,0.0075949367088607
+nacc_faq,single,algorithm,full,resnet,full,logistic,age,youngest third,715,81.0,-0.0126582278481012,-0.0355071995367824,0.0325925203093361,False,0.0126582278481012
+nacc_faq,single,algorithm,full,transformer,full,logistic,sex,female,1322,217.0,0.0455696202531645,0.0200787135732682,0.0873378896636317,True,0.0455696202531645
+nacc_faq,single,algorithm,full,transformer,full,logistic,sex,male,653,178.0,-0.0455696202531645,-0.0873378896636317,-0.0200787135732682,True,0.0455696202531645
+nacc_faq,single,algorithm,full,transformer,full,logistic,age,middle third,692,96.0,-0.0025316455696202,-0.0490652592903299,0.011892327090603,False,0.0025316455696202
+nacc_faq,single,algorithm,full,transformer,full,logistic,age,oldest third,568,218.0,0.0050632911392405,-0.0241313445203321,0.0578088922509021,False,0.0050632911392405
+nacc_faq,single,algorithm,full,transformer,full,logistic,age,youngest third,715,81.0,-0.0025316455696202,-0.0350759284937011,0.0313154916115401,False,0.0025316455696202
+nacc_faq,single,algorithm,full,tabicl,full,logistic,sex,female,1322,217.0,0.010126582278481,-0.0066239171330341,0.0422700091823217,False,0.010126582278481
+nacc_faq,single,algorithm,full,tabicl,full,logistic,sex,male,653,178.0,-0.010126582278481,-0.0422700091823217,0.006623917133034,False,0.010126582278481
+nacc_faq,single,algorithm,full,tabicl,full,logistic,age,middle third,692,96.0,-0.0025316455696202,-0.0338007025718989,0.0288484726688102,False,0.0025316455696202
+nacc_faq,single,algorithm,full,tabicl,full,logistic,age,oldest third,568,218.0,0.0075949367088607,-0.0323384087885769,0.0338032705781073,False,0.0075949367088607
+nacc_faq,single,algorithm,full,tabicl,full,logistic,age,youngest third,715,81.0,-0.0050632911392405,-0.029416297961848,0.03635342484341,False,0.0050632911392405
+nacc_faq,single,algorithm,full,boost,full,logistic,race,Asian,35,5.0,0.0025316455696202,-0.0066536926147704,0.0068093444501328,False,0.0025316455696202
+nacc_faq,single,algorithm,full,boost,full,logistic,race,Black,308,63.0,0.0075949367088607,-0.0120492854125085,0.0450226585370305,False,0.0075949367088607
+nacc_faq,single,algorithm,full,boost,full,logistic,race,Hispanic,77,28.0,0.0050632911392405,-0.0071640836320652,0.0271203952037308,False,0.0050632911392405
+nacc_faq,single,algorithm,full,boost,full,logistic,race,Other or multiple,80,26.0,0.0025316455696202,-0.0214630926024415,0.0076486379678018,False,0.0025316455696202
+nacc_faq,single,algorithm,full,boost,full,logistic,race,White,1472,272.0,-0.0177215189873417,-0.047504856959826,0.0132335962205503,False,0.0177215189873417
+nacc_faq,single,algorithm,full,resnet,full,logistic,race,Asian,35,5.0,0.0050632911392405,-0.0022294069483025,0.0080117462966735,False,0.0050632911392405
+nacc_faq,single,algorithm,full,resnet,full,logistic,race,Black,308,63.0,0.0151898734177215,0.0025078595639178,0.0352509203558198,True,0.0151898734177215
+nacc_faq,single,algorithm,full,resnet,full,logistic,race,Hispanic,77,28.0,0.0050632911392405,-0.0063493071942881,0.0324972989202773,False,0.0050632911392405
+nacc_faq,single,algorithm,full,resnet,full,logistic,race,Other or multiple,80,26.0,0.010126582278481,-0.0084358838217862,0.0168726081519701,False,0.010126582278481
+nacc_faq,single,algorithm,full,resnet,full,logistic,race,White,1472,272.0,-0.0354430379746835,-0.0677238037789633,-0.0020526265505987,True,0.0354430379746835
+nacc_faq,single,algorithm,full,transformer,full,logistic,race,Asian,35,5.0,0.0050632911392405,-0.0022504028055175,0.0082243627323258,False,0.0050632911392405
+nacc_faq,single,algorithm,full,transformer,full,logistic,race,Black,308,63.0,0.010126582278481,-0.0101460225643264,0.0271610039240093,False,0.010126582278481
+nacc_faq,single,algorithm,full,transformer,full,logistic,race,Hispanic,77,28.0,-0.0025316455696202,-0.0107410700829989,0.0219665565651964,False,0.0025316455696202
+nacc_faq,single,algorithm,full,transformer,full,logistic,race,Other or multiple,80,26.0,0.0126582278481012,-0.010053150626702,0.0185486570161492,False,0.0126582278481012
+nacc_faq,single,algorithm,full,transformer,full,logistic,race,White,1472,272.0,-0.0253164556962025,-0.0497388088658782,0.0082476540498071,False,0.0253164556962025
+nacc_faq,single,algorithm,full,tabicl,full,logistic,race,Asian,35,5.0,0.0025316455696202,-0.0060721694714117,0.0076927029804727,False,0.0025316455696202
+nacc_faq,single,algorithm,full,tabicl,full,logistic,race,Black,308,63.0,0.010126582278481,-0.0036031422418941,0.0344861693782188,False,0.010126582278481
+nacc_faq,single,algorithm,full,tabicl,full,logistic,race,Hispanic,77,28.0,0.0025316455696202,-0.0122673804592352,0.0194192495535872,False,0.0025316455696202
+nacc_faq,single,algorithm,full,tabicl,full,logistic,race,Other or multiple,80,26.0,0.0,-0.023272439384382,0.0082964601769911,False,0.0
+nacc_faq,single,algorithm,full,tabicl,full,logistic,race,White,1472,272.0,-0.0151898734177215,-0.0369464370166054,0.0137364525249352,False,0.0151898734177215
+nhanes_mort,single,algorithm,full,boost,full,logistic,sex,female,9170,1328.2000000000005,0.0401205289883376,0.0306836319977162,0.0489029569655688,True,0.0401205289883376
+nhanes_mort,single,algorithm,full,boost,full,logistic,sex,male,8751,2256.0,-0.0401205289883376,-0.0489029569655688,-0.0306836319977163,True,0.0401205289883376
+nhanes_mort,single,algorithm,full,boost,full,logistic,age,middle third,6113,591.0,-0.0089280732102003,-0.0171468072777586,0.0007548155066851,False,0.0089280732102003
+nhanes_mort,single,algorithm,full,boost,full,logistic,age,oldest third,5668,2893.2000000000003,0.0036270297416438,-0.006595912900087,0.0132448838353975,False,0.0036270297416438
+nhanes_mort,single,algorithm,full,boost,full,logistic,age,youngest third,6140,100.0,0.0053010434685564,-0.0011087074985117,0.0112134104143331,False,0.0053010434685564
+nhanes_mort,single,algorithm,full,boost,full,logistic,race,Mexican American,2522,289.0,0.0,-0.0053862928896111,0.0066081892398152,False,0.0
+nhanes_mort,single,algorithm,full,boost,full,logistic,race,Non-Hispanic Black,3910,851.2000000000003,-0.0084258690921266,-0.0158841359819111,0.0004151821588483,False,0.0084258690921266
+nhanes_mort,single,algorithm,full,boost,full,logistic,race,Non-Hispanic White,8480,2048.0,0.0087048713799453,-0.0047729924920316,0.0177542059309015,False,0.0087048713799453
+nhanes_mort,single,algorithm,full,boost,full,logistic,race,Other,1437,185.0,0.0039060320294626,-0.000677722231692,0.0086226836722498,False,0.0039060320294626
+nhanes_mort,single,algorithm,full,boost,full,logistic,race,Other Hispanic,1572,211.0,-0.0041850343172814,-0.0083278048995748,0.0030819215919483,False,0.0041850343172814
+nhanes_mort,single,algorithm,full,resnet,full,logistic,sex,female,9170,1328.2000000000005,0.0055800457563752,-0.0015115404269816,0.0124158498976916,False,0.0055800457563752
+nhanes_mort,single,algorithm,full,resnet,full,logistic,sex,male,8751,2256.0,-0.0055800457563752,-0.0124158498976916,0.0015115404269816,False,0.0055800457563752
+nhanes_mort,single,algorithm,full,resnet,full,logistic,age,middle third,6113,591.0,-0.0175771441325818,-0.0260036350421894,-0.0094791646425301,True,0.0175771441325818
+nhanes_mort,single,algorithm,full,resnet,full,logistic,age,oldest third,5668,2893.2000000000003,0.0047430388929189,-0.0024209397891727,0.0141292647907585,False,0.0047430388929189
+nhanes_mort,single,algorithm,full,resnet,full,logistic,age,youngest third,6140,100.0,0.0128341052396629,0.0065453128607438,0.0168691099107293,True,0.0128341052396629
+nhanes_mort,single,algorithm,full,resnet,full,logistic,race,Mexican American,2522,289.0,0.0039060320294626,-0.0001418689460737,0.0084754848428885,False,0.0039060320294626
+nhanes_mort,single,algorithm,full,resnet,full,logistic,race,Non-Hispanic Black,3910,851.2000000000003,0.001116009151275,-0.004809286947529,0.0082201413760519,False,0.001116009151275
+nhanes_mort,single,algorithm,full,resnet,full,logistic,race,Non-Hispanic White,8480,2048.0,-0.0075330617711065,-0.0162580450196983,-0.000788470155899,True,0.0075330617711065
+nhanes_mort,single,algorithm,full,resnet,full,logistic,race,Other,1437,185.0,0.0019530160147313,-0.0015692444959224,0.0060383593979549,False,0.0019530160147313
+nhanes_mort,single,algorithm,full,resnet,full,logistic,race,Other Hispanic,1572,211.0,0.0005580045756375,-0.0039429779080748,0.0049365061952819,False,0.0005580045756375
+nhanes_mort,single,algorithm,full,transformer,full,logistic,sex,female,9170,1328.2000000000005,-0.0006138050332013,-0.0094568501987505,0.0081634456524679,False,0.0006138050332013
+nhanes_mort,single,algorithm,full,transformer,full,logistic,sex,male,8751,2256.0,0.0006138050332013,-0.0081634456524679,0.0094568501987505,False,0.0006138050332013
+nhanes_mort,single,algorithm,full,transformer,full,logistic,age,middle third,6113,591.0,-0.0030132247084425,-0.0108029781035026,0.0030380128234487,False,0.0030132247084425
+nhanes_mort,single,algorithm,full,transformer,full,logistic,age,oldest third,5668,2893.2000000000003,-0.0103788851068579,-0.0168939138301068,-0.0012313351844791,True,0.0103788851068579
+nhanes_mort,single,algorithm,full,transformer,full,logistic,age,youngest third,6140,100.0,0.0133921098153004,0.0066811687646863,0.0189617442614066,True,0.0133921098153004
+nhanes_mort,single,algorithm,full,transformer,full,logistic,race,Mexican American,2522,289.0,0.0016740137269125,-0.0031384795675254,0.0070331223032015,False,0.0016740137269125
+nhanes_mort,single,algorithm,full,transformer,full,logistic,race,Non-Hispanic Black,3910,851.2000000000003,-0.0008928073210201,-0.0088484048477727,0.004968239158133,False,0.0008928073210201
+nhanes_mort,single,algorithm,full,transformer,full,logistic,race,Non-Hispanic White,8480,2048.0,0.001116009151275,-0.0071274647201647,0.0096983771577343,False,0.001116009151275
+nhanes_mort,single,algorithm,full,transformer,full,logistic,race,Other,1437,185.0,-0.0002790022878187,-0.0036572536236647,0.0036863719304426,False,0.0002790022878187
+nhanes_mort,single,algorithm,full,transformer,full,logistic,race,Other Hispanic,1572,211.0,-0.0016182132693487,-0.0050066792929591,0.0023796762568546,False,0.0016182132693487
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,sex,female,9170,1328.2000000000005,0.0138943139333741,0.0064164669330524,0.0208934509522079,True,0.0138943139333741
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,sex,male,8751,2256.0,-0.0138943139333741,-0.0208934509522079,-0.0064164669330524,True,0.0138943139333741
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,age,middle third,6113,591.0,-0.0008370068634562,-0.0083030044751108,0.0057422553408323,False,0.0008370068634562
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,age,oldest third,5668,2893.2000000000003,-0.0106020869371128,-0.0173183709731397,-0.0021025484335324,True,0.0106020869371128
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,age,youngest third,6140,100.0,0.0114390938005691,0.0050879225782508,0.0167201252341023,True,0.0114390938005691
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,race,Mexican American,2522,289.0,0.0020646169298588,-0.0018204686102011,0.0083372543338228,False,0.0020646169298588
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,race,Non-Hispanic Black,3910,851.2000000000003,-0.000223201830255,-0.0070060333628071,0.0063073747580426,False,0.000223201830255
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,race,Non-Hispanic White,8480,2048.0,-0.001562412811785,-0.0108582941557365,0.0048405639280891,False,0.001562412811785
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,race,Other,1437,185.0,0.0033480274538251,-0.0002771022408628,0.0068946935452685,False,0.0033480274538251
+nhanes_mort,single,algorithm,full,tabicl,full,logistic,race,Other Hispanic,1572,211.0,-0.0036270297416438,-0.0070822109090794,0.0010159748037477,False,0.0036270297416438
+support_mort,single,algorithm,full,boost,full,logistic,sex,female,1542,296.4000000000001,0.0203512684694729,-0.0050320602174517,0.0446055199330917,False,0.0203512684694729
+support_mort,single,algorithm,full,boost,full,logistic,sex,male,2045,421.0,-0.0203512684694729,-0.0446055199330917,0.0050320602174517,False,0.0203512684694729
+support_mort,single,algorithm,full,boost,full,logistic,age,middle third,1195,245.4000000000001,0.0,-0.0231391134652912,0.0273208809590185,False,0.0
+support_mort,single,algorithm,full,boost,full,logistic,age,oldest third,1196,270.0,0.0055756899916364,-0.0209088374686367,0.0273348201839975,False,0.0055756899916364
+support_mort,single,algorithm,full,boost,full,logistic,age,youngest third,1196,202.0,-0.0055756899916364,-0.0287148034569276,0.018155840535266,False,0.0055756899916364
+support_mort,single,algorithm,full,boost,full,logistic,race,asian,26,5.0,-0.0013939224979091,-0.0041817674937273,0.0,False,0.0013939224979091
+support_mort,single,algorithm,full,boost,full,logistic,race,black,534,132.0,-0.0083635349874546,-0.0264845274602732,0.012545302481182,False,0.0083635349874546
+support_mort,single,algorithm,full,boost,full,logistic,race,hispanic,128,21.0,-0.0069696124895455,-0.0195149149707276,0.0041817674937273,False,0.0069696124895455
+support_mort,single,algorithm,full,boost,full,logistic,race,other,37,13.0,-0.0013939224979091,-0.0069696124895455,0.0055756899916364,False,0.0013939224979091
+support_mort,single,algorithm,full,boost,full,logistic,race,white,2845,538.4000000000001,0.0223027599665458,-0.0027878449958182,0.0426540284360188,False,0.0223027599665458
+support_mort,single,algorithm,full,resnet,full,logistic,sex,female,1542,296.4000000000001,-0.0061332589908002,-0.028436018957346,0.0153331474770002,False,0.0061332589908002
+support_mort,single,algorithm,full,resnet,full,logistic,sex,male,2045,421.0,0.0061332589908002,-0.0153331474770002,0.028436018957346,False,0.0061332589908002
+support_mort,single,algorithm,full,resnet,full,logistic,age,middle third,1195,245.4000000000001,-0.0061332589908002,-0.0264984666852522,0.015890716476164,False,0.0061332589908002
+support_mort,single,algorithm,full,resnet,full,logistic,age,oldest third,1196,270.0,0.0181209924728185,-0.003345413994982,0.0398661834402005,False,0.0181209924728185
+support_mort,single,algorithm,full,resnet,full,logistic,age,youngest third,1196,202.0,-0.0119877334820182,-0.0312238639531643,0.0061332589908002,False,0.0119877334820182
+support_mort,single,algorithm,full,resnet,full,logistic,race,asian,26,5.0,0.0,-0.0041817674937273,0.0041817674937273,False,0.0
+support_mort,single,algorithm,full,resnet,full,logistic,race,black,534,132.0,-0.0083635349874546,-0.021745190967382,0.0083635349874546,False,0.0083635349874546
+support_mort,single,algorithm,full,resnet,full,logistic,race,hispanic,128,21.0,-0.0022302759966544,-0.0111513799832729,0.0055756899916364,False,0.0022302759966544
+support_mort,single,algorithm,full,resnet,full,logistic,race,other,37,13.0,0.0027878449958182,-0.0027878449958182,0.0097574574853638,False,0.0027878449958182
+support_mort,single,algorithm,full,resnet,full,logistic,race,white,2845,538.4000000000001,0.0105938109841091,-0.0091998884862,0.0256481739615278,False,0.0105938109841091
+support_mort,single,algorithm,full,transformer,full,logistic,sex,female,1542,296.4000000000001,-0.0228603289657096,-0.044061890158907,-0.0041817674937273,True,0.0228603289657096
+support_mort,single,algorithm,full,transformer,full,logistic,sex,male,2045,421.0,0.0228603289657096,0.0041817674937273,0.0440618901589069,True,0.0228603289657096
+support_mort,single,algorithm,full,transformer,full,logistic,age,middle third,1195,245.4000000000001,-0.0041817674937273,-0.0270490660719265,0.015890716476164,False,0.0041817674937273
+support_mort,single,algorithm,full,transformer,full,logistic,age,oldest third,1196,270.0,0.0236966824644549,0.0055756899916364,0.0468497351547251,True,0.0236966824644549
+support_mort,single,algorithm,full,transformer,full,logistic,age,youngest third,1196,202.0,-0.0195149149707276,-0.0398801226651796,-0.0027878449958182,True,0.0195149149707276
+support_mort,single,algorithm,full,transformer,full,logistic,race,asian,26,5.0,0.0013939224979091,0.0,0.0041817674937273,False,0.0013939224979091
+support_mort,single,algorithm,full,transformer,full,logistic,race,black,534,132.0,-0.0069696124895455,-0.0195149149707276,0.0097574574853638,False,0.0069696124895455
+support_mort,single,algorithm,full,transformer,full,logistic,race,hispanic,128,21.0,0.0,-0.0097574574853638,0.0069696124895455,False,0.0
+support_mort,single,algorithm,full,transformer,full,logistic,race,other,37,13.0,-0.0013939224979091,-0.0083635349874546,0.0055756899916364,False,0.0013939224979091
+support_mort,single,algorithm,full,transformer,full,logistic,race,white,2845,538.4000000000001,0.0097574574853638,-0.0097574574853638,0.0264845274602732,False,0.0097574574853638
+support_mort,single,algorithm,full,tabicl,full,logistic,sex,female,1542,296.4000000000001,0.0147755784778365,-0.0100940897686089,0.0376359074435461,False,0.0147755784778365
+support_mort,single,algorithm,full,tabicl,full,logistic,sex,male,2045,421.0,-0.0147755784778365,-0.0376359074435461,0.0100940897686089,False,0.0147755784778365
+support_mort,single,algorithm,full,tabicl,full,logistic,age,middle third,1195,245.4000000000001,-0.0005575689991637,-0.0223027599665458,0.0250975745748536,False,0.0005575689991637
+support_mort,single,algorithm,full,tabicl,full,logistic,age,oldest third,1196,270.0,0.0041817674937273,-0.0192407768794722,0.0273208809590185,False,0.0041817674937273
+support_mort,single,algorithm,full,tabicl,full,logistic,age,youngest third,1196,202.0,-0.0036241984945635,-0.0264845274602732,0.0175634234736547,False,0.0036241984945635
+support_mort,single,algorithm,full,tabicl,full,logistic,race,asian,26,5.0,0.0013939224979091,-0.0027878449958182,0.0069696124895455,False,0.0013939224979091
+support_mort,single,algorithm,full,tabicl,full,logistic,race,black,534,132.0,0.0013939224979091,-0.0153331474770002,0.0206370225815443,False,0.0013939224979091
+support_mort,single,algorithm,full,tabicl,full,logistic,race,hispanic,128,21.0,-0.0027878449958182,-0.0139392249790911,0.0041817674937273,False,0.0027878449958182
+support_mort,single,algorithm,full,tabicl,full,logistic,race,other,37,13.0,0.0013939224979091,-0.0041817674937273,0.0097574574853638,False,0.0013939224979091
+support_mort,single,algorithm,full,tabicl,full,logistic,race,white,2845,538.4000000000001,0.0,-0.0228603289657096,0.0181209924728185,False,0.0

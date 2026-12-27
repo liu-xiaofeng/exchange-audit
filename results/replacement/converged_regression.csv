@@ -1,0 +1,39 @@
+part,quantity,value,lo,hi,solved_value,solved_lo,solved_hi
+40 replacements of the regression,"places moved per 1,000, median",220.66850994982258,,,221.8510424423702,,
+40 replacements of the regression,"net cases per 1,000 places, median",3.744757339724386,,,3.930195678816798,,
+40 replacements of the regression,capture differences with an interval above 0,8.0,,,8.0,,
+40 replacements of the regression,capture differences with an interval below 0,1.0,,,1.0,,
+40 replacements of the regression,"pooled capture difference, mean of the four methods, points",0.79058263869897,-0.28535311895834997,1.86651839635631,0.8271852946599301,-0.3315823868093799,1.9859529761292496
+recurrence on two halves,"moves that recurred, % of places moved, median",24.235054662645005,,,24.267775048849018,,
+recurrence on two halves,"moves that were reversed, % of places moved, median",5.1707430400885555,,,5.144814494909385,,
+recurrence on two halves,"comparisons in which more moves recurred than were reversed, of 40",40.0,,,40.0,,
+recurrence on two halves,"single splits in which more moves recurred than were reversed, of 400",396.0,,,396.0,,
+recurrence on two halves,"combinations of method and split with an excess in all nine sources, of 40",39.0,,,39.0,,
+cases of the recurring moves,"comparisons with an interval above 0, of 40",13.0,,,13.0,,
+cases of the recurring moves,"comparisons with an interval below 0, of 40",4.0,,,4.0,,
+cases of the recurring moves,"direction open from pairs of lists, of 40",40.0,,,40.0,,
+cases of the recurring moves,"direction open also when the size of every pattern is known, of 40",34.0,,,35.0,,
+cases of the recurring moves,"the same, of the comparisons with an interval that excludes 0",15.0,,,15.0,,
+cases of the recurring moves,"TabICLv2, dementia, net cases per 1,000 places",-0.1336451720681585,-6.471547925798511,8.324784065249247,-0.3675242231874426,-6.3682639485143335,8.24090434431773
+cases of the recurring moves,"TabICLv2, hospital stays, net cases per 1,000 places",15.041440041440046,9.307875266444078,20.923839714787302,14.99395666062333,9.083863600998663,20.85184032921136
+cases of the recurring moves,"of these, only stays to give birth",13.378838239949356,10.16809454535441,17.218526124802917,13.331354859132638,10.101820026562152,17.16256074456287
+cases of the recurring moves,"stays from July to December, net cases per 1,000 places",4.607750023743949,1.1807188002993525,7.685539725493292,4.7088992306961694,1.4121372177541762,8.12430539577717
+cases of the recurring moves,"of these, only stays to give birth, July to December",0.9022699211701016,0.2656227392664689,1.6728320337040234,0.7360623041124512,0.1894544905148407,1.483671849542758
+cases of the recurring moves,"only stays to give birth, July to December, trained on these months minus on the whole year, panels 22 and 23",-3.630211795992023,-5.891175741826063,-1.810041696750024,-3.8439073036375744,-6.057763128295474,-2.0513061729517563
+cases of the recurring moves,"target cases gained twice, July to December, trained on these months minus on the whole year, panels 22 and 23",-1.7048152721056002,-3.691614660979748,0.0508666476603074,-1.1905214170386582,-2.834434306112908,0.7129738577976964
+cases of the recurring moves,"target cases in % of the places gained twice, July to December, trained on these months minus on the whole year, panels 22 and 23",2.49752540217455,0.9147692086589928,4.008704094036062,3.211440233625668,1.73905510946549,4.875067687479847
+cases of the recurring moves,"target cases lost twice, July to December, trained on these months minus on the whole year, panels 22 and 23",-3.401438883084813,-4.865989742195218,-2.0659480399359835,-3.4726707189666604,-4.962850132651159,-2.080907857601978
+cases of the recurring moves,"all stays, July to December, trained on these months minus on the whole year, panels 22 and 23",-1.9335881850128096,-5.09985007472367,1.0599857885752395,-1.5617580017095722,-4.372897919459253,1.4214091691864528
+cases of the recurring moves,"only stays to give birth, July to December, trained on these months minus on the whole year, panel 24",-2.1741374987093827,-4.808312910671091,-0.0680119171602593,-1.709515170287771,-4.510000033575596,0.4949528258565663
+cases of the recurring moves,"target cases gained twice, July to December, trained on these months minus on the whole year, panel 24",0.3716978627372977,-3.034656547921624,4.099745574554283,0.1592990840302555,-3.221128760948259,3.7360642662022943
+cases of the recurring moves,"target cases in % of the places gained twice, July to December, trained on these months minus on the whole year, panel 24",4.777552208088908,1.849111149793688,8.255496647117566,4.057771336871952,1.3288247988684776,7.152331452020025
+cases of the recurring moves,"target cases lost twice, July to December, trained on these months minus on the whole year, panel 24",-3.5134297977786644,-5.7669226963764295,-1.158266995172199,-1.854064339130053,-4.488015741338313,0.7321307209798749
+cases of the recurring moves,"all stays, July to December, trained on these months minus on the whole year, panel 24",1.7109901618065804,-3.151675799689214,6.858065856825143,0.3038482528725374,-4.687553970857926,5.340385400900245
+"hospital stays, panels 22 and 23","target cases reached, regression trained on any stay",905.0,,,899.0,,
+"hospital stays, panels 22 and 23","target cases reached, regression trained on the target",972.0,,,961.0,,
+"hospital stays, panels 22 and 23","new outcome minus new method, whole year, points",3.2147676884518943,2.0361059595009525,4.543425938260566,2.578561789088099,1.3920760016866756,3.971114518097929
+"hospital stays, panels 22 and 23","new outcome minus new method, July to December, points",0.0385719411553608,-1.5349205588218486,1.564192638822122,0.1462145676354467,-1.5422574962311366,1.5400755098114696
+"hospital stays, panel 24","target cases reached, regression trained on any stay",277.0,,,270.0,,
+"hospital stays, panel 24","target cases reached, regression trained on the target",300.0,,,299.0,,
+"hospital stays, panel 24","new outcome minus new method, whole year, points",3.1985294117647003,1.015510110294137,5.099721645497475,3.014705882352936,0.4936283310451662,4.933812378680028
+"hospital stays, panel 24","new outcome minus new method, July to December, points",-0.2640845070422557,-3.966859791064132,2.815978545327369,-0.2640845070422557,-3.939354946910639,2.7780680600214285

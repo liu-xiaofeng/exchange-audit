@@ -1,0 +1,13 @@
+# The analysis of the paper (Python 3.12). The exchange_audit tool itself needs none of these.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+
+# only for GUSTO-I (make data-gusto)
+pyreadr==0.5.9
+
+# only for the networks and TabICLv2 (make fit); not installed by default:
+#   pip install torch==2.10.0 tabicl==2.1.0 safetensors==0.6.2
