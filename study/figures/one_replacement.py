@@ -67,11 +67,11 @@ ROWS = [('keep', 'keep a place', f'{kept:.1f} places', f'{case_kept:.1f} cases',
 for name, head, l1, l2, hue in ROWS:
     y = mid(seg_r[name])
     if l2:
+        t = c.text(LX, y - 1.75, head, 6.0, INK, 'bold', zorder=3)
         if name != 'keep':                             # the words are ink on the color of the stream
-            c.rect(LX - 1.0, y - 3.7, 15.6, 3.8, fc=hue, r=1.2, z=2)
-        c.text(LX, y - 1.75, head, 6.0, INK, 'bold', zorder=3)
-        c.text(LX, y + 2.0, l1 + ',', 5.5, GRAY)
-        c.text(LX + 14.4, y + 2.0, l2, 5.5, INK if name != 'keep' else GRAY, 'bold' if name != 'keep' else 'normal')
+            c.rect(LX - 1.3, y - 3.7, c.width(t) + 2.6, 3.8, fc=hue, r=1.2, z=2)
+        t = c.text(LX, y + 2.0, l1 + ',', 5.5, GRAY)
+        c.text(LX + c.width(t) + 0.6, y + 2.0, l2, 5.5, INK if name != 'keep' else GRAY, 'bold' if name != 'keep' else 'normal')
     else:
         c.text(LX, y - 1.5, head, 5.8, hue)
         c.text(LX, y + 1.5, l1, 5.6, GRAY)

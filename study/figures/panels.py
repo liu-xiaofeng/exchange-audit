@@ -230,7 +230,7 @@ CLEAR = {'nacc_faq': 'Functional impairment', 'a4_amyloid': 'Amyloid, trial', 'i
          'support_mort': 'Death by day 180', 'gusto_mort': 'Death by day 30', 'diab_readmit': 'Readmission', 'meps_admit': 'Hospital stay'}
 
 
-def limits(c, letter, w=104.0, h=52.0, title='Pairwise tables allow both gains and losses', sub='Net cases per 1,000 places in 17 comparisons with 95% CIs excluding zero'):
+def limits(c, letter, w=104.0, h=52.0, title='Pairwise tables allow both gains and losses', sub='Net cases per 1,000 places in 17 comparisons with 95% CIs excluding 0'):
     """Limits from pairs of lists against the interval from all 4 lists: w x (h + 23) mm."""
     c.panel(letter, title, sub)
     b = table('recurrence/pairs_of_lists').merge(table('recurrence/intervals')[['task', 'model', 'net_per1000', 'net_per1000_lo', 'net_per1000_hi']], on=['task', 'model'])
@@ -255,8 +255,8 @@ def limits(c, letter, w=104.0, h=52.0, title='Pairwise tables allow both gains a
         c.marker(fx(q.net), y, MARK[q.model], SIZE[q.model] - 0.4, INK, WHITE, 0.5, z=5)
     c.line(fx(0), Y - 0.6, fx(0), Y + h, INK, 0.7, ls=(0, (3, 2)), z=3)
     drawn_axis(c, fx, Y + h + 0.4, [-80, -40, 0, 40, 80])
-    c.text(fx(-40), Y + h + 6.6, 'the recurring moves lose cases', T3, GRAY, ha='center')
-    c.text(fx(40), Y + h + 6.6, 'gain cases', T3, GRAY, ha='center')
+    c.text(fx(0) - 1.6, Y + h + 6.6, 'the recurring moves lose cases', T3, GRAY, ha='right')
+    c.text(fx(0) + 1.6, Y + h + 6.6, 'gain cases', T3, GRAY)
     y = Y + h + 11.0
     c.line(0.2, y, 4.4, y, INK, 0.9)
     c.marker(2.3, y, 'o', 4.0, INK, WHITE, 0.4)
@@ -454,8 +454,7 @@ def who(c, letter, w=180.0, title='Places gained and lost after retraining regre
                 num = [(f'{twice:.0f}', INK, 'bold')] + ([(f'+{once:.0f}', GRAY, 'normal')] if round(once) else [])
                 dx = 1.4
                 for word, hue, weight in num if side > 0 else num[::-1]:
-                    c.text(e + side * dx, y, word, T3, hue, weight, ha='left' if side > 0 else 'right')
-                    dx += 1.35 * len(word) + (0.9 if side > 0 else 0.6)
+                    dx += 0.9 + c.width(c.text(e + side * dx, y, word, T3, hue, weight, ha='left' if side > 0 else 'right'))
             right = x0 + W + N - 1.0
             c.text(right, y, f'of {q.cases:.0f}', T3, GRAY, ha='right')
             c.text(right - 8.0, y, f'{q.after:.0f}', T3, INK, 'bold', ha='right')
@@ -538,14 +537,14 @@ def eligible(c, letter, w=180.0, title='Three of four eligible patients have no 
         c.rect(x, Y, k * n, H, fc=fc, ec=WHITE, lw=0.8, z=2)
         wide = k * n > 14
         if i == 0:
-            c.text(x, Y + H + 2.6, 'Dementia', T3, INK, 'bold')
-            c.text(x, Y + H + 5.7, f'{n:,}', T3, INK)
+            c.text(x, Y + H + 2.6, 'Dementia', T3, INK)
+            c.text(x, Y + H + 5.7, f'{n:,}', T3, INK, 'bold')
         elif wide:
             c.text(x + k * n / 2, Y + H / 2 - 1.5, word if k * n > 27 else 'No dementia', T3, tc, ha='center', zorder=4)
             c.text(x + k * n / 2, Y + H / 2 + 1.6, f'{n:,}', T3, tc, 'bold', ha='center', zorder=4)
         else:
             c.text(x + k * n / 2, Y + H + 2.6, word, T3 - 0.2, INK, ha='center')
-            c.text(x + k * n / 2, Y + H + 5.7, f'{n:,}', T3 - 0.2, INK, ha='center')
+            c.text(x + k * n / 2, Y + H + 5.7, f'{n:,}', T3 - 0.2, INK, 'bold', ha='center')
         x += k * n
     for a, b, word, hue in ((0, k * known, f'Diagnosis recorded: {known:,} ({100 * known / N:.0f}%)', BLUE_D), (k * known + 0.6, w, f'No diagnosis recorded: {N - known:,} ({100 * (N - known) / N:.0f}%)', STEEL_D)):
         c.line(a, Y - 1.4, b, Y - 1.4, hue, 1.2)
@@ -629,7 +628,7 @@ def forest(c, letter=None, w=180.0, row=3.45, title='', sub=None, plus=False):
     fx = fx_of(XF, WF, -80, 80)
     HY = 3.0
     per = lambda z, v: 1000 * v / z.places
-    c.text(0, HY + 3.2, 'Task and source', T3, INK, 'bold')
+    c.text(0.6, HY + 3.2, 'Task and source', T3, INK, 'bold')
     c.text(COL['model'], HY + 3.2, 'New model', T3, INK, 'bold')
     c.text((COL['moved'] - 11.0 + COL['ci']) / 2, HY - 0.6, 'Per 1,000 places', T3, INK, 'bold', ha='center')
     c.line(COL['moved'] - 11.0, HY + 1.2, COL['ci'], HY + 1.2, GRAY, 0.5)

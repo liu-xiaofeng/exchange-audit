@@ -12,6 +12,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, PathPatch, Rectangle
 from matplotlib.path import Path as MPath
 from matplotlib.text import Text
+from matplotlib.textpath import text_to_path
 
 from study.paths import RESULTS, ROOT
 
@@ -88,6 +89,11 @@ class Canvas:
     def text(self, x, y, s, size=6.2, color=INK, weight='normal', ha='left', va='center', **kw):
         return self.fig.text(x, y + self.dy, s, transform=self.tr, fontsize=size, color=color,
                              fontweight=weight, ha=ha, va=va, **kw)
+
+    def width(self, t):
+        """Width of a text in millimeters, in the size it has when the figure is saved."""
+        t.set_fontsize(max(SMALLEST, t.get_fontsize()))
+        return text_to_path.get_text_width_height_descent(t.get_text(), t.get_fontproperties(), False)[0] / 72 / MM
 
     def rect(self, x, y, w, h, fc=FOG, ec='none', lw=0.0, r=0.0, z=-5, **kw):
         y = y + self.dy
