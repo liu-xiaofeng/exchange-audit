@@ -9,7 +9,7 @@ from study.figures.style import BLUE, GRAY, INK, MID, ROSE, RULE, TASK_BREAK, TA
 signs = table('recurrence/paired_results')
 signs = signs[np.isclose(signs.alpha, 0.20)].set_index(['task', 'model'])
 SIGNS = [('both_ahead', ROSE), ('signs_differ', '#D9DDE1'), ('tie', WHITE), ('both_behind', BLUE)]
-TOP, PITCH = 11.5, 5.4
+TOP, PITCH = 11.5, 6.4
 END = TOP + 10 * PITCH
 c = Canvas(END + 9.0, width=140.0)
 c.text(2, 4, 'The model that reached more cases on the two halves', 7.2, INK, 'bold')
@@ -22,8 +22,8 @@ for k, task in enumerate(TASK_ORDER):
     if task in TASK_BREAK and k:
         c.line(2, y - PITCH / 2, 138, y - PITCH / 2, RULE, 0.6)
     name, source = TASK_NAME[task]
-    c.text(2, y - 1.15, name, 5.9, INK, 'bold')
-    c.text(2, y + 1.35, source, 5.3, GRAY)
+    c.text(2, y - 1.3, name, 5.9, INK, 'bold')
+    c.text(2, y + 1.5, source, 5.3, GRAY)
     for key, hue in SIGNS:
         if counts[key]:
             a.barh(k, counts[key], left=left, height=0.66, color=hue, lw=0.5, edgecolor=MID if key == 'tie' else WHITE, zorder=2)

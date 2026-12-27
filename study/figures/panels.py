@@ -370,7 +370,7 @@ def paired(c, blocks, w, lo, hi, ticks, label, head, step=3.2):
     y -= 1.0
     drawn_axis(c, fx, y, ticks)
     c.text(X + W / 2, y + 6.2, label, T3 + 0.2, INK, ha='center')
-    return y + 10.6
+    return y + 10.0
 
 
 def reasons(c, letter, w=87.0, title='Net cases from recurring changes', sub='TabICLv2 for logistic regression, net cases per 1,000 places', pitch=7.7):
@@ -672,8 +672,8 @@ def forest(c, letter=None, w=180.0, row=3.45, title='', sub=None, plus=False):
     c.line(fx(0), top - 0.6, fx(0), y, INK, 0.6, ls=(0, (3, 2)))
     drawn_axis(c, fx, y, [-80, -40, 0, 40, 80], fmt=lambda v: num(float(v)).replace('.0', ''))
     for x0, x1, words, ha in ((fx(0) - 1.0, fx(-80), 'Fewer cases', 'right'), (fx(0) + 1.0, fx(80), 'More cases', 'left')):       # direction of the net number
-        c.text(x0, y + 7.6, words, T3 - 0.2, GRAY, ha=ha)
-        c.arrow(x0, y + 5.6, x1, y + 5.6, GRAY, 0.6, head=2.2)
+        c.text(x0, y + 8.2, words, T3 - 0.2, GRAY, ha=ha)
+        c.arrow(x0, y + 5.7, x1, y + 5.7, GRAY, 0.6, head=2.2)
     return y
 
 

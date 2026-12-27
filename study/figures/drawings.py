@@ -89,13 +89,13 @@ def exchange(c, letter, title='Replacing regression with AI exchanges places', s
     c.text(28.6, KY, 'future case', T3, GRAY)
     c.circle(45.6, KY, R, fc=WHITE, ec=SLATE, lw=0.7)
     c.text(47.6, KY, 'no event', T3, GRAY)
-    TW, TG, TY, TH = 21.9, 1.45, KY + 4.0, 11.0
+    TW, TG, TY, TH = 21.9, 1.45, KY + 3.6, 10.6
     for k, (label, value, fc) in enumerate((('Places moved', f'{moved} of {PLACES}', FOG), ('Cases gained', signed(gained, 0), AMBER_S), ('Cases lost', signed(-lost, 0), STEEL_M),
                                             ('Net cases', signed(gained - lost, 0), FOG))):
         tx = k * (TW + TG)
         c.rect(tx, TY, TW, TH, fc=fc, r=1.3, z=-4)
-        c.text(tx + TW / 2, TY + 3.1, label, T3, INK if fc != FOG else GRAY, ha='center')
-        c.text(tx + TW / 2, TY + 7.4, value, 9.6, INK, 'bold', ha='center')
+        c.text(tx + TW / 2, TY + 3.0, label, T3, INK if fc != FOG else GRAY, ha='center')
+        c.text(tx + TW / 2, TY + 7.2, value, 9.6, INK, 'bold', ha='center')
 
 
 S = 2.45                                    # side of a list box
@@ -153,10 +153,10 @@ def twice(c, letter, title='Both models are developed twice', sub='On two halves
     KY = bottom + 4.6
     for x, dark, words in ((6.8, 1, 'invited'), (31.6, 0, 'not invited')):
         c.rect(x, KY - S / 2, S, S, fc=INK if dark else WHITE, ec=INK if dark else MID, lw=0.7, r=0.45, z=4)
-        c.text(x + 3.8, KY, words, T3, GRAY)
+        c.text(x + 4.4, KY, words, T3, GRAY)
     for x, hue, words in ((5.6, AMBER, 'gains a place'), (30.4, STEEL, 'loses a place')):
-        c.arrow(x, KY + 4.6, x + 4.6, KY + 4.6, hue, 1.5, head=2.9, z=2)
-        c.text(x + 5.8 - 0.8, KY + 4.6, words, T3, GRAY)
+        c.arrow(x, KY + 4.6, x + 4.3, KY + 4.6, hue, 1.5, head=2.9, z=2)
+        c.text(x + 5.6, KY + 4.6, words, T3, GRAY)
 
 
 def _cells(c, x, y, n, fc, ec, cw=1.4, ch=1.8, vertical=False):
@@ -264,13 +264,13 @@ def models(c, letter, title='The five models', sub='All methods use the same pre
     for j in range(4):
         c.rect(TX + j * CW, QY, CW, CH + 0.2, fc=AMBER_S if j % 2 else AMBER_L, ec=WHITE, lw=0.4, z=3)
     c.text(TX + 4 * CW + 1.6, QY + CH / 2 + 0.15, '?', 7.0, INK, 'bold', ha='center')
-    c.arrow(x + 13.6, MC - 0.6, x + 16.0, MC - 0.6, INK, 0.8, head=2.1)
-    c.rect(x + 16.4, MC - 6.2, 13.4, 11.4, fc=ROSE_L, ec=INK, lw=0.8, r=1.4, z=1)
-    c.text(x + 23.1, MC - 3.8, 'pretrained', 6.2, INK, 'bold', ha='center', zorder=3)
-    c.text(x + 23.1, MC - 1.1, 'Transformer', 6.2, INK, 'bold', ha='center', zorder=3)
-    c.text(x + 23.1, MC + 2.4, 'weights fixed', 6.0, GRAY, ha='center', zorder=3)
-    c.arrow(x + 30.1, MC - 0.6, x + 32.2, MC - 0.6, INK, 0.8, head=2.1)
-    c.text(x + 35.0, MC - 0.6, 'risk', 6.6, INK, 'bold', ha='center')
+    c.arrow(x + 13.3, MC - 0.6, x + 15.4, MC - 0.6, INK, 0.8, head=2.1)
+    c.rect(x + 15.7, MC - 6.2, 15.0, 11.4, fc=ROSE_L, ec=INK, lw=0.8, r=1.4, z=1)
+    c.text(x + 23.2, MC - 3.8, 'pretrained', 6.2, INK, 'bold', ha='center', zorder=3)
+    c.text(x + 23.2, MC - 1.1, 'Transformer', 6.2, INK, 'bold', ha='center', zorder=3)
+    c.text(x + 23.2, MC + 2.4, 'weights fixed', 6.0, GRAY, ha='center', zorder=3)
+    c.arrow(x + 31.0, MC - 0.6, x + 32.9, MC - 0.6, INK, 0.8, head=2.1)
+    c.text(x + 35.5, MC - 0.6, 'risk', 6.6, INK, 'bold', ha='center')
 
 
 # current and new list on half 1, current and new list on half 2; every list has 4 places

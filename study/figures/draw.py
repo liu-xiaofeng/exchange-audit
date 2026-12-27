@@ -18,7 +18,7 @@ def exchange_audit():
     c.line(95.0, 1, 95.0, 81, RULE, 0.6)
     with c.at(98, 0):
         drawings.twice(c, 'B')
-    c.line(0, 83.4, 180, 83.4, RULE, 0.6)
+    c.line(0, 83.7, 180, 83.7, RULE, 0.6)
     with c.at(0, 85.8):
         drawings.eight(c, 'C')
     c.line(105.0, 86.8, 105.0, 149, RULE, 0.6)
@@ -110,7 +110,7 @@ def hospital_stays():
     c.line(90.0, 1, 90.0, 96.4, RULE, 0.6)
     with c.at(93, 0):
         panels.changes(c, 'B')
-    c.line(0, 98.8, 180, 98.8, RULE, 0.6)
+    c.line(0, 99.2, 180, 99.2, RULE, 0.6)
     with c.at(0, 101.2):
         panels.who(c, 'C')
     return c
